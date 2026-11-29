@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/how-to-pick-a-salt-spreader-for-a-pickup",
+      "destination": "/guides/how-to-pick-a-salt-spreader-for-a-pickup/index.html"
+    },
+    {
+      "source": "/guides/how-to-pick-a-salt-spreader-for-a-pickup/",
+      "destination": "/guides/how-to-pick-a-salt-spreader-for-a-pickup/index.html"
+    },
+    {
       "source": "/guides/plow-mount-types-between-brands",
       "destination": "/guides/plow-mount-types-between-brands/index.html"
     },
