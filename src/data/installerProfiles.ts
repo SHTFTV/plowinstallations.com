@@ -24,7 +24,8 @@ export const installerProfiles = [
     "associatedPostIds": [
       "aldergrove-ford-f550-commercial-snow-plow-salter-builds",
       "boss-drag-pro-8-16-parking-lot-killer",
-      "snowex-8100pp-power-plow-truck-fit-mount-parts"
+      "snowex-8100pp-power-plow-truck-fit-mount-parts",
+      "boss-drag-pro-full-flow-hydraulics-install"
     ]
   }
 ] as const;

@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/boss-drag-pro-full-flow-hydraulics-install",
+      "destination": "/guides/boss-drag-pro-full-flow-hydraulics-install/index.html"
+    },
+    {
+      "source": "/guides/boss-drag-pro-full-flow-hydraulics-install/",
+      "destination": "/guides/boss-drag-pro-full-flow-hydraulics-install/index.html"
+    },
+    {
       "source": "/guides/how-to-pick-a-salt-spreader-for-a-pickup",
       "destination": "/guides/how-to-pick-a-salt-spreader-for-a-pickup/index.html"
     },
