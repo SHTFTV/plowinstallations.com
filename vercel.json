@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/tailgate-vs-v-box-spreaders",
+      "destination": "/guides/tailgate-vs-v-box-spreaders/index.html"
+    },
+    {
+      "source": "/guides/tailgate-vs-v-box-spreaders/",
+      "destination": "/guides/tailgate-vs-v-box-spreaders/index.html"
+    },
+    {
       "source": "/guides/boss-drag-pro-full-flow-hydraulics-install",
       "destination": "/guides/boss-drag-pro-full-flow-hydraulics-install/index.html"
     },
