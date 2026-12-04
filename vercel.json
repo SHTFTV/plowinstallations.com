@@ -60,6 +60,14 @@
       "destination": "/guides/will-snow-plow-void-truck-warranty/index.html"
     },
     {
+      "source": "/guides/western-hts-76-half-ton-truck-fitment-installation-quote",
+      "destination": "/guides/western-hts-76-half-ton-truck-fitment-installation-quote/index.html"
+    },
+    {
+      "source": "/guides/western-hts-76-half-ton-truck-fitment-installation-quote/",
+      "destination": "/guides/western-hts-76-half-ton-truck-fitment-installation-quote/index.html"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
