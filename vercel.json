@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/western-pro-plow-3-stainless-vs-powder-coated",
+      "destination": "/guides/western-pro-plow-3-stainless-vs-powder-coated/index.html"
+    },
+    {
+      "source": "/guides/western-pro-plow-3-stainless-vs-powder-coated/",
+      "destination": "/guides/western-pro-plow-3-stainless-vs-powder-coated/index.html"
+    },
+    {
       "source": "/guides/pre-season-snow-plow-inspection-checklist",
       "destination": "/guides/pre-season-snow-plow-inspection-checklist/index.html"
     },
