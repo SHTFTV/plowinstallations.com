@@ -27,6 +27,8 @@ def with_installer_banner(page):
  banner=f'<!-- INSTALLER-RECRUITMENT-START --><aside class="installer-recruitment-banner" aria-label="Installer network invitation"><strong>Are you a plow installation company?</strong><a href="{OTHER_CITIES}#join-network">Get listed in your city ↗</a></aside><!-- INSTALLER-RECRUITMENT-END -->'
  if '<!-- INSTALLER-RECRUITMENT-START -->' in page:
   page=re.sub(r'<!-- INSTALLER-RECRUITMENT-START -->[\s\S]*?<!-- INSTALLER-RECRUITMENT-END -->',lambda _:banner,page,count=1)
+ elif '<aside class="installer-recruitment-banner"' in page:
+  page=re.sub(r'<aside class="installer-recruitment-banner"[^>]*>[\s\S]*?</aside>',lambda _:banner,page,count=1)
  else:
   page,n=re.subn(r'(<main\b[^>]*>)',lambda m:m[1]+banner,page,count=1)
   if n!=1:raise ValueError('Guide is missing its main element')
