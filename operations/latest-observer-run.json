@@ -1,31 +1,126 @@
 {
   "status": {
     "site": "plowinstallations.com",
-    "checkedAt": "2026-12-10T02:06:54.063036+00:00",
+    "checkedAt": "2026-12-10T02:09:30.794064+00:00",
     "trigger": "push",
-    "sourceCommit": "1ae67d9c9968a4be6d945c6a43c2b16543a5c2b6",
+    "sourceCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
     "scope": "Existing guide publication observer; not an article author or publisher",
-    "status": "attention-required",
-    "checkedGuides": 0,
-    "passedGuides": 0,
-    "failures": [
-      {
-        "id": "discovery",
-        "status": "metadata-invalid"
-      }
-    ],
+    "status": "existing-guides-verified",
+    "checkedGuides": 21,
+    "passedGuides": 21,
+    "failures": [],
     "automaticArticleWriterConfigured": false,
     "automaticPublicationVerified": false,
     "noEligibleContentReason": "No approved publication queue or automatic author is connected; existing guides are observed without creating new posts.",
     "timestampMeaning": "Last material observer state change; use native Actions run for freshness"
   },
-  "results": [],
-  "failures": [
+  "results": [
     {
-      "id": "discovery",
-      "status": "metadata-invalid",
-      "privateReason": "Unexpected hero asset host/path"
+      "id": "aldergrove-ford-f550-commercial-snow-plow-salter-builds",
+      "url": "https://www.plowinstallations.com/guides/aldergrove-ford-f550-commercial-snow-plow-salter-builds/",
+      "status": "done"
+    },
+    {
+      "id": "boss-drag-pro-8-16-parking-lot-killer",
+      "url": "https://www.plowinstallations.com/guides/boss-drag-pro-8-16-parking-lot-killer/",
+      "status": "done"
+    },
+    {
+      "id": "boss-drag-pro-full-flow-hydraulics-install",
+      "url": "https://www.plowinstallations.com/guides/boss-drag-pro-full-flow-hydraulics-install/",
+      "status": "done"
+    },
+    {
+      "id": "fisher-ez-v-half-ton-used-plow-fitment-service",
+      "url": "https://www.plowinstallations.com/guides/fisher-ez-v-half-ton-used-plow-fitment-service/",
+      "status": "done"
+    },
+    {
+      "id": "how-long-does-plow-installation-take",
+      "url": "https://www.plowinstallations.com/guides/how-long-does-plow-installation-take/",
+      "status": "done"
+    },
+    {
+      "id": "how-to-pick-a-salt-spreader-for-a-pickup",
+      "url": "https://www.plowinstallations.com/guides/how-to-pick-a-salt-spreader-for-a-pickup/",
+      "status": "done"
+    },
+    {
+      "id": "metal-pless-plbh-0836-16-hydraulic-wing-plow",
+      "url": "https://www.plowinstallations.com/guides/metal-pless-plbh-0836-16-hydraulic-wing-plow/",
+      "status": "done"
+    },
+    {
+      "id": "plow-mount-types-between-brands",
+      "url": "https://www.plowinstallations.com/guides/plow-mount-types-between-brands/",
+      "status": "done"
+    },
+    {
+      "id": "polar-vortex-preseason-plow-readiness-durand",
+      "url": "https://www.plowinstallations.com/guides/polar-vortex-preseason-plow-readiness-durand/",
+      "status": "done"
+    },
+    {
+      "id": "pre-season-snow-plow-inspection-checklist",
+      "url": "https://www.plowinstallations.com/guides/pre-season-snow-plow-inspection-checklist/",
+      "status": "done"
+    },
+    {
+      "id": "preseason-snowplow-parts-service-aldergrove",
+      "url": "https://www.plowinstallations.com/guides/preseason-snowplow-parts-service-aldergrove/",
+      "status": "done"
+    },
+    {
+      "id": "preseason-snowplow-repair-checklist-durand",
+      "url": "https://www.plowinstallations.com/guides/preseason-snowplow-repair-checklist-durand/",
+      "status": "done"
+    },
+    {
+      "id": "sno-way-29hd-76-truck-fitment-mount-controls",
+      "url": "https://www.plowinstallations.com/guides/sno-way-29hd-76-truck-fitment-mount-controls/",
+      "status": "done"
+    },
+    {
+      "id": "sno-way-lineup-truck-plow-fitment-durand",
+      "url": "https://www.plowinstallations.com/guides/sno-way-lineup-truck-plow-fitment-durand/",
+      "status": "done"
+    },
+    {
+      "id": "snow-plow-installation-costs",
+      "url": "https://www.plowinstallations.com/guides/snow-plow-installation-costs/",
+      "status": "done"
+    },
+    {
+      "id": "snowex-8100pp-power-plow-truck-fit-mount-parts",
+      "url": "https://www.plowinstallations.com/guides/snowex-8100pp-power-plow-truck-fit-mount-parts/",
+      "status": "done"
+    },
+    {
+      "id": "tailgate-vs-v-box-spreaders",
+      "url": "https://www.plowinstallations.com/guides/tailgate-vs-v-box-spreaders/",
+      "status": "done"
+    },
+    {
+      "id": "western-hts-76-half-ton-truck-fitment-installation-quote",
+      "url": "https://www.plowinstallations.com/guides/western-hts-76-half-ton-truck-fitment-installation-quote/",
+      "status": "done"
+    },
+    {
+      "id": "western-pro-plow-3-stainless-vs-powder-coated",
+      "url": "https://www.plowinstallations.com/guides/western-pro-plow-3-stainless-vs-powder-coated/",
+      "status": "done"
+    },
+    {
+      "id": "western-ultramount-2-attachment-installation-guide",
+      "url": "https://www.plowinstallations.com/guides/western-ultramount-2-attachment-installation-guide/",
+      "status": "done"
+    },
+    {
+      "id": "will-snow-plow-void-truck-warranty",
+      "url": "https://www.plowinstallations.com/guides/will-snow-plow-void-truck-warranty/",
+      "status": "done"
     }
   ],
-  "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48453859771"
+  "failures": [],
+  "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955"
 }

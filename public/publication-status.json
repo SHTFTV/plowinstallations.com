@@ -1,18 +1,13 @@
 {
   "site": "plowinstallations.com",
-  "checkedAt": "2026-12-10T02:06:54.063036+00:00",
+  "checkedAt": "2026-12-10T02:09:30.794064+00:00",
   "trigger": "push",
-  "sourceCommit": "1ae67d9c9968a4be6d945c6a43c2b16543a5c2b6",
+  "sourceCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
   "scope": "Existing guide publication observer; not an article author or publisher",
-  "status": "attention-required",
-  "checkedGuides": 0,
-  "passedGuides": 0,
-  "failures": [
-    {
-      "id": "discovery",
-      "status": "metadata-invalid"
-    }
-  ],
+  "status": "existing-guides-verified",
+  "checkedGuides": 21,
+  "passedGuides": 21,
+  "failures": [],
   "automaticArticleWriterConfigured": false,
   "automaticPublicationVerified": false,
   "noEligibleContentReason": "No approved publication queue or automatic author is connected; existing guides are observed without creating new posts.",

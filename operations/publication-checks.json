@@ -203,6 +203,159 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/44697084314",
       "loadedCommit": "6dda01dcd30afce3d03230f4cd31e18f20d571ab",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "boss-drag-pro-full-flow-hydraulics-install",
+        "title": "BOSS DRAG PRO Rear Plow Install at Full Flow Hydraulics",
+        "url": "https://www.plowinstallations.com/guides/boss-drag-pro-full-flow-hydraulics-install/",
+        "publishedAt": "2026-11-29T23:31:50.664Z",
+        "image": "https://www.plowinstallations.com/brand/boss-drag-pro-full-flow-hydraulics-install.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:21.013604+00:00",
+        "verifiedAt": "2026-12-10T02:09:21.013620+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "how-long-does-plow-installation-take",
+        "title": "How Long Does a Plow Installation Take?",
+        "url": "https://www.plowinstallations.com/guides/how-long-does-plow-installation-take/",
+        "publishedAt": "2026-11-26T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/how-long-does-plow-installation-take.png"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:22.146019+00:00",
+        "verifiedAt": "2026-12-10T02:09:22.146040+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "how-to-pick-a-salt-spreader-for-a-pickup",
+        "title": "How to Pick a Salt Spreader for a Pickup",
+        "url": "https://www.plowinstallations.com/guides/how-to-pick-a-salt-spreader-for-a-pickup/",
+        "publishedAt": "2026-11-29T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/how-to-pick-a-salt-spreader-for-a-pickup.png"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:22.786540+00:00",
+        "verifiedAt": "2026-12-10T02:09:22.786559+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "plow-mount-types-between-brands",
+        "title": "Plow Mount Types: What Changes Between Brands",
+        "url": "https://www.plowinstallations.com/guides/plow-mount-types-between-brands/",
+        "publishedAt": "2026-11-27T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/plow-mount-types-between-brands.png"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:23.917114+00:00",
+        "verifiedAt": "2026-12-10T02:09:23.917148+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "pre-season-snow-plow-inspection-checklist",
+        "title": "Pre-Season Snow Plow Inspection Checklist",
+        "url": "https://www.plowinstallations.com/guides/pre-season-snow-plow-inspection-checklist/",
+        "publishedAt": "2026-12-01T14:00:00+00:00",
+        "image": "https://www.plowinstallations.com/images/editorial/pre-season-snow-plow-inspection-checklist-dec1.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:25.096241+00:00",
+        "verifiedAt": "2026-12-10T02:09:25.096257+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "tailgate-vs-v-box-spreaders",
+        "title": "Tailgate vs V-Box Spreaders: Which Fits Your Truck and Routes?",
+        "url": "https://www.plowinstallations.com/guides/tailgate-vs-v-box-spreaders/",
+        "publishedAt": "2026-11-30T14:00:00+00:00",
+        "image": "https://www.plowinstallations.com/images/editorial/tailgate-vs-v-box-spreaders-v2.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:28.578875+00:00",
+        "verifiedAt": "2026-12-10T02:09:28.578892+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "western-hts-76-half-ton-truck-fitment-installation-quote",
+        "title": "WESTERN HTS 7\u20326\u2033: What to Bring for a Half-Ton Plow Fitment Review",
+        "url": "https://www.plowinstallations.com/guides/western-hts-76-half-ton-truck-fitment-installation-quote/",
+        "publishedAt": "2026-12-03T21:00:00-08:00",
+        "image": "https://www.plowinstallations.com/images/editorial/western-hts-76-half-ton-truck-fitment-installation-quote.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:29.059428+00:00",
+        "verifiedAt": "2026-12-10T02:09:29.059444+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "western-pro-plow-3-stainless-vs-powder-coated",
+        "title": "Comparing WESTERN PRO-PLOW 3 Stainless and Powder-Coated Steel Quotes",
+        "url": "https://www.plowinstallations.com/guides/western-pro-plow-3-stainless-vs-powder-coated/",
+        "publishedAt": "2026-12-04T11:36:27-08:00",
+        "image": "https://www.plowinstallations.com/brand/western-pro-plow-3-stainless-vs-powder-coated.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:29.514335+00:00",
+        "verifiedAt": "2026-12-10T02:09:29.514351+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "will-snow-plow-void-truck-warranty",
+        "title": "Will a Snow Plow Void Your Truck Warranty?",
+        "url": "https://www.plowinstallations.com/guides/will-snow-plow-void-truck-warranty/",
+        "publishedAt": "2026-11-24T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/will-snow-plow-void-truck-warranty.png"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-10T02:09:30.792984+00:00",
+        "verifiedAt": "2026-12-10T02:09:30.793003+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
+      "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
+      "siteSopVersion": 8
     }
   ]
 }
