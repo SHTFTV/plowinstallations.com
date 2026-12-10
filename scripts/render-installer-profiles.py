@@ -36,6 +36,20 @@ def with_installer_banner(page):
   page=page.replace('</head>','<link rel="stylesheet" href="/installer-flow.css"></head>',1)
  return page
 
+def reserve_installer_card_space(page):
+ def add_class(match):
+  opening=match[0]
+  classes=re.search(r'\bclass=(["\'])(.*?)\1',opening)
+  if not classes:
+   return opening[:-1]+' class="has-installer-card">'
+  if 'has-installer-card' in classes[2].split():
+   return opening
+  return opening[:classes.end(2)]+' has-installer-card'+opening[classes.end(2):]
+ result,count=re.subn(r'<body\b[^>]*>',add_class,page,count=1)
+ if count!=1:
+  raise ValueError('Associated guide is missing its body element')
+ return result
+
 def render_all():
  ps=load_profiles();out={}
  previews=[]
@@ -57,7 +71,7 @@ def render_all():
     metadata=json.loads(sm.group(1))
     metadata['contributor']={'@type':'Person','name':p['ownerName'],'url':ORIGIN+p['profilePath'],'affiliation':{'@type':'LocalBusiness','@id':ORIGIN+p['profilePath']+'#business','name':p['businessName']}}
     t=t[:sm.start(1)]+json.dumps(metadata,ensure_ascii=False)+t[sm.end(1):]
-   out[path]=t
+   out[path]=reserve_installer_card_space(t)
    article=json.loads((ROOT/'content/articles'/f'{slug}.json').read_text());im=article.get('image') or article.get('featuredImage')
    # Prefer the exact already-published schema image/caption, not a guessed product variant.
    schema=json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>',t).group(1));im=schema['image'];src=im if isinstance(im,str) else im['url'];credit=(im.get('caption','') if isinstance(im,dict) else 'Source credit in the article')

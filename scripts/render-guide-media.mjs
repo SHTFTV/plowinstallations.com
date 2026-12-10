@@ -8,13 +8,25 @@ const profiles=await Promise.all((await readdir(registry)).filter(n=>n.endsWith(
 const routes=[{path:'/',kind:'platform'},{path:'/installers/',kind:'directory'},...profiles.flatMap(profile=>[{path:profile.profilePath,kind:'profile',profile},...profile.associatedPosts.map(post=>({path:`/guides/${post.id}/`,kind:'article',profile}))])];
 const output=path.join(process.env.RUNNER_TEMP??'/tmp','plow-guide-visual');await mkdir(output,{recursive:true});
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
-for(const p of profiles){const source=await readFile(path.join(root,'public',p.image.path));if(sha(source)!==p.image.sourceSHA256)throw Error('Original source changed');const live=await fetch(origin+p.image.path);if(!live.ok||sha(Buffer.from(await live.arrayBuffer()))!==p.image.sourceSHA256)throw Error('Public original photograph differs');}
+for(const p of profiles){const source=await readFile(path.join(root,'public',p.image.path));if(sha(source)!==p.image.sourceSHA256)throw Error('Original source changed');const live=await fetch(origin+p.image.path,{signal:AbortSignal.timeout(20000)});if(!live.ok||sha(Buffer.from(await live.arrayBuffer()))!==p.image.sourceSHA256)throw Error('Public original photograph differs');}
 const report={observedAt:new Date().toISOString(),sourceCommit:process.env.GITHUB_SHA,runURL:`https://github.com/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}`,scope:'Platform, installer directory/profile, and both associated articles at desktop and phone widths',humanVisualAcceptance:'Separate actual screenshot review required; technical checks alone do not approve visual quality',rows:[]};
 const browser=await chromium.launch({headless:true});
 try{for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){for(const route of routes){
  const page=await browser.newPage({viewport,deviceScaleFactor:1});const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const response=await page.goto(origin+route.path,{waitUntil:'networkidle',timeout:60000});if(response?.status()!==200)throw Error('Public route not200: '+route.path);
- await page.locator('h1').waitFor();await page.evaluate(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));});
+ await page.locator('h1').waitFor();
+ await page.evaluate(async()=>{
+  const images=[...document.images];
+  // Full-page verification needs images below the initial viewport as well.
+  for(const image of images) if(image.loading==='lazy') image.loading='eager';
+  let timer;
+  try{
+   await Promise.race([
+    Promise.all([document.fonts.ready,...images.map(image=>image.decode().catch(()=>{}))]),
+    new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('Timed out waiting for document fonts and images')),20000);}),
+   ]);
+  }finally{clearTimeout(timer);}
+ });
  const proof=await page.evaluate(({route,origin})=>{
   const all=(q)=>[...document.querySelectorAll(q)];const globalText=all('header,footer').map(el=>el.textContent+' '+all.call(null,'header a,footer a').map(a=>a.href).join(' ')).join(' ');
   const card=document.querySelector('#owner-business-card'),profile=route.profile;let owner=null;

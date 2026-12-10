@@ -11,6 +11,7 @@ def assert_platform_shell(html):
   if re.search(r'Full.?Flow|Durand|Aldergrove|604.?817|info@fullflow',region.group(1),re.I):raise ValueError('Business identity leaked into platform '+tag)
   if '/installers/' not in region.group(1):raise ValueError('Missing platform installer directory')
 def assert_owner_binding(html,profile):
+ if not re.search(r'<body\b[^>]*\bclass="[^"]*\bhas-installer-card\b',html):raise ValueError('Owner card requires reserved layout space')
  if html.count('id="owner-business-card"')!=1:raise ValueError('Exactly one owner card required')
  card=re.search(r'<details\b[^>]*id="owner-business-card"[^>]*>[\s\S]*?</details>',html).group(0)
  if not re.search(r'<details\b[^>]*\bopen(?:\s|>)',card):raise ValueError('Owner card must be initially visible')
