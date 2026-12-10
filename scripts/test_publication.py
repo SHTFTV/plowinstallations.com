@@ -31,6 +31,17 @@ class Tests(unittest.TestCase):
  def test_ambiguous_or_missing_imageobject_urls_are_rejected(self):
   for image in [{'@type':'ImageObject'},{'@type':'ImageObject','url':{}},{'@type':'Other','url':'https://www.plowinstallations.com/brand/example.webp'},['https://www.plowinstallations.com/brand/example.webp']]:
    with self.subTest(image=image),self.assertRaises(ValueError):self.metadata_with_image(image)
+ def test_editorial_image_array_resolves_to_the_exact_source_file(self):
+  article=v.article_metadata(P/'public/guides/tailgate-vs-v-box-spreaders/index.html')
+  path=P/'public/images/editorial/tailgate-vs-v-box-spreaders-v2.jpg'
+  original=path.read_bytes()
+  v.validate_image(article['image'],original)
+  with self.assertRaisesRegex(ValueError,'differs'):v.validate_image(article['image'],original+b'changed')
+ def test_imported_image_scope_rejects_an_unknown_asset_and_mismatched_bytes(self):
+  article=v.article_metadata(P/'public/guides/how-long-does-plow-installation-take/index.html')
+  self.assertIn(article['image'],v.IMPORTED_IMAGE_DIGESTS)
+  with self.assertRaisesRegex(ValueError,'host/path'):v.validate_image_url(v.IMPORTED_IMAGE_ORIGIN+'unlisted.png')
+  with self.assertRaisesRegex(ValueError,'differs'):v.validate_image(article['image'],b'\x89PNG\r\n\x1a\n'+b'x'*1100)
  def test_current_imageobject_article_verifies_exact_public_photo_and_rejects_changed_bytes(self):
   p=P/'public/guides/metal-pless-plbh-0836-16-hydraulic-wing-plow/index.html';a=v.article_metadata(p);photo=(P/'public/brand/plowinstallations-metal-pless-plowmaxx.webp').read_bytes()
   for changed in [False,True]:

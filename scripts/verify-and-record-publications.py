@@ -5,6 +5,15 @@ from datetime import datetime,timezone,timedelta
 from html.parser import HTMLParser
 ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://www.plowinstallations.com'
+IMPORTED_IMAGE_ORIGIN = 'https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/'
+# Public assets retained by the November editorial imports. Pin the bytes
+# because these four images have no copy committed to this repository.
+IMPORTED_IMAGE_DIGESTS = {
+ IMPORTED_IMAGE_ORIGIN + 'how-long-does-plow-installation-take.png': '6c2522b17f6085bcac9779497738d04ed5d47e8d4545ba010d79935be439ebbc',
+ IMPORTED_IMAGE_ORIGIN + 'how-to-pick-a-salt-spreader-for-a-pickup.png': 'c365f92dfac2f2a784378e533bf4a74f75698e9c924ae4a66605240bb37aac15',
+ IMPORTED_IMAGE_ORIGIN + 'plow-mount-types-between-brands.png': 'dcc1ebe1430fbc129f7ab892d39ca275dbfdff4e4aee5dcddc4c00a8f4f2c252',
+ IMPORTED_IMAGE_ORIGIN + 'will-snow-plow-void-truck-warranty.png': '577b2841f5f30bacdbb9902c23b27bd69eeb4b31e7d37b5d3c5c8b30f975833f',
+}
 class Schemas(HTMLParser):
  def __init__(self):super().__init__();self.on=False;self.raw=[];self.current=''
  def handle_starttag(self,t,a):
@@ -28,6 +37,10 @@ def article_metadata(path):
  if re.fullmatch(r'\d{4}-\d{2}-\d{2}',a['datePublished']):stamp=stamp.replace(tzinfo=timezone.utc)
  if not stamp.tzinfo or stamp>datetime.now(timezone.utc)+timedelta(minutes=5):raise ValueError('Accurate nonfuture publication date required')
  image=a.get('image')
+ if isinstance(image,list) and len(image)==1 and isinstance(image[0],str):
+  candidate=image[0]
+  if candidate in IMPORTED_IMAGE_DIGESTS or candidate.startswith(ORIGIN+'/images/editorial/'):
+   image=candidate
  if isinstance(image,dict):
   if image.get('@type')!='ImageObject':raise ValueError('Unsupported article image metadata')
   image=image.get('url')
@@ -57,13 +70,24 @@ def fetch(url,binary=False):
   return data if binary else data.decode()
 
 def validate_image_url(url):
- if not isinstance(url,str) or not re.fullmatch(r'https://www\.plowinstallations\.com/brand/[a-zA-Z0-9._-]+\.(?:png|jpe?g|webp)',url,re.I):raise ValueError('Unexpected hero asset host/path')
+ if not isinstance(url,str):
+  raise ValueError('Unexpected hero asset host/path')
+ if url in IMPORTED_IMAGE_DIGESTS:
+  return
+ if not re.fullmatch(re.escape(ORIGIN)+r'/(?:brand|images/editorial)/[a-zA-Z0-9._-]+\.(?:png|jpe?g|webp)',url):
+  raise ValueError('Unexpected hero asset host/path')
 
 def validate_image(url,data):
  validate_image_url(url)
  if len(data)<1000 or not (data.startswith(b'\x89PNG\r\n\x1a\n') or data.startswith(b'\xff\xd8\xff') or (data.startswith(b'RIFF') and data[8:12]==b'WEBP')):raise ValueError('Live featured image unavailable or unsupported')
- local=ROOT/'public/brand'/url.rsplit('/',1)[-1]
- if not local.is_file() or hashlib.sha256(data).digest()!=hashlib.sha256(local.read_bytes()).digest():raise ValueError('Live featured image differs from canonical source')
+ expected=IMPORTED_IMAGE_DIGESTS.get(url)
+ if expected is None:
+  local=ROOT/'public'/url.removeprefix(ORIGIN+'/')
+  if not local.is_file():
+   raise ValueError('Canonical featured image is missing from source')
+  expected=hashlib.sha256(local.read_bytes()).hexdigest()
+ if hashlib.sha256(data).hexdigest()!=expected:
+  raise ValueError('Live featured image differs from canonical source')
 
 def verify(a,timeout=180):
  deadline=time.time()+timeout;error='Awaiting build'
