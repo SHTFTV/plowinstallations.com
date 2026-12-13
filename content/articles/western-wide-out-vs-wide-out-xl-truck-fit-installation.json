@@ -1,0 +1,413 @@
+{
+  "id": "western-wide-out-vs-wide-out-xl-truck-fit-installation",
+  "url": "https://www.plowinstallations.com/guides/western-wide-out-vs-wide-out-xl-truck-fit-installation/",
+  "publishedAt": "2026-12-12T16:13:31-08:00",
+  "author": "PlowInstallations Editorial",
+  "publisher": "PlowInstallations",
+  "featuredImage": {
+    "path": "/brand/western-wide-out-official-action.jpeg",
+    "sourceUrl": "https://westernplows.com/wp-content/uploads/2021/05/wide-out-flared-adjustable-wing-snowplow-15-scaled-1.jpeg",
+    "sourcePage": "https://westernplows.com/products/wide-out-wide-out-xl/",
+    "width": 2048,
+    "height": 1366,
+    "sha256": "e0dfb5749632521c55a5da08025b8d8e31384ed8cbb185f2318e1e93faf6f950",
+    "credit": "WESTERN Products / Douglas Dynamics",
+    "caption": "WESTERN manufacturer photo of a WIDE-OUT-family adjustable-wing plow clearing snow beside a building.",
+    "alt": "Red WESTERN WIDE-OUT-family adjustable-wing plow on a gray pickup clearing snow beside a building.",
+    "scope": "Manufacturer WIDE-OUT family photograph; exact XL model not established",
+    "display": "Original bytes; contain in a 16:9 frame; no crop, upscale or image manipulation"
+  },
+  "schemaVersion": 1,
+  "slug": "western-wide-out-vs-wide-out-xl-truck-fit-installation",
+  "title": "WESTERN WIDE-OUT vs WIDE-OUT XL: Truck Fit, Working Width and Installation Planning",
+  "description": "Compare WESTERN WIDE-OUT and WIDE-OUT XL widths, weights, exact truck fit, mounting, electrical packages and service questions before requesting an installation quote.",
+  "deck": "The right expandable plow starts with the truck and the route. Use the manufacturer’s dimensions to compare the two models, then price a complete installation and ownership plan.",
+  "sourceReviewed": "2026-12-12",
+  "editorialScope": "Based on WESTERN’s published specifications, manuals and fit resources, with original PlowInstallations route and ownership analysis. No hands-on installation, performance test or dealer affiliation is claimed.",
+  "directAnswer": {
+    "text": "For mixed routes with narrow entrances and frequent repositioning, start by pricing a manufacturer-approved WIDE-OUT package. Put the WIDE-OUT XL on the shortlist when wider, open pushes recur throughout the route and the exact truck supports the approved installation. Choose against the narrowest access, loaded-vehicle limits and service requirements you actually have. Additional width earns its place when you can use it repeatedly; a truck badge and a brochure’s largest dimension are insufficient selection criteria.",
+    "sourceIds": [
+      "western-quickmatch"
+    ]
+  },
+  "sections": [
+    {
+      "id": "compare-widths",
+      "heading": "Which width should you compare?",
+      "paragraphs": [
+        {
+          "text": "Match the quoted model identifier to the table, and distinguish blade width from full-angle plowing width.",
+          "sourceIds": [
+            "western-current-specs"
+          ]
+        },
+        {
+          "text": "For route planning, identify the configuration you expect to use for each task. A clear, open push and an angled pass beside parked vehicles present different questions. Measure entrances, turning pockets and snow-storage access separately; the blade specification does not establish the completed truck’s entire transport envelope."
+        }
+      ],
+      "tableId": "wide-out-model-comparison",
+      "afterTableParagraphs": [
+        {
+          "text": "Published weights exclude the vehicle mount, which WESTERN lists at another 28–145 lb. Ask the installer to confirm the complete configuration’s weight.",
+          "sourceIds": [
+            "western-current-specs"
+          ]
+        },
+        {
+          "text": "The class ranges are manufacturer catalog categories. An individual truck still needs an exact application check. Keep the current specifications with the quote so a used listing or older brochure does not silently become the purchasing specification."
+        }
+      ]
+    },
+    {
+      "id": "route-selection",
+      "heading": "Where will the extra working width actually help?",
+      "paragraphs": [
+        {
+          "text": "Map the route as a sequence of tasks: entering each property, opening a lane, moving along rows, crossing aisles, turning and placing snow. Mark the width you can use at each stage. Include parked-car conditions rather than measuring an empty lot and assuming that arrangement will remain available during service."
+        },
+        {
+          "text": "A route with repeated, unobstructed pushes gives a wider configuration more opportunities to be useful. A route dominated by tight entrances, short pushes and frequent backing may spend more time on positioning than on the actual push. These are planning judgments, not tested productivity claims for either WESTERN model."
+        },
+        {
+          "text": "Look at the destination for the snow as carefully as the clearing area. A large lot can feed a small stacking pocket behind an island. If the final approach controls every load, buying for the open centre alone can miss the route’s constraint. Walk curb returns, slopes, pedestrian crossings and places where a truck must turn without entering live traffic."
+        },
+        {
+          "text": "Use your own route records to compare options. Separate time spent pushing from time spent waiting, repositioning, travelling between sites and returning for obstructed areas. Then ask which steps a different blade could realistically change. Avoid converting a width increase directly into a percentage reduction in total route time."
+        }
+      ]
+    },
+    {
+      "id": "exact-truck-fit",
+      "heading": "What must be checked on the exact truck?",
+      "paragraphs": [
+        {
+          "text": "Run WESTERN’s QuickMatch selection for the actual vehicle and have the proposed configuration reviewed against its application requirements. The manufacturer’s truck-class listing is a starting point, not confirmation that every pickup in that category accepts either plow.",
+          "sourceIds": [
+            "western-quickmatch"
+          ]
+        },
+        {
+          "text": "Prepare one truck sheet for each vehicle being considered. Useful information includes:"
+        }
+      ],
+      "bullets": [
+        "Model year, make, model, VIN, cab style, wheelbase, drivetrain and engine.",
+        "The vehicle’s stated gross vehicle and front/rear axle weight ratings, together with relevant factory equipment and plow-preparation information.",
+        "Existing front equipment, service body or dump body, spreader, hitch equipment and other permanent upfits.",
+        "The intended operating load: driver, regular passengers, fuel, tools and the actual material load planned for any spreader.",
+        "Existing plow model, serial information, mount, controller and identifiable electrical components if any equipment may be retained."
+      ],
+      "afterBulletsParagraphs": [
+        {
+          "text": "Ask the installer how the completed, operating truck will be checked against the vehicle and plow manufacturers’ requirements. An overall payload figure does not explain how the proposed load is distributed between axles. Have assumptions about equipment, materials and occupants recorded so the assessment represents the truck that will leave the yard.",
+          "sourceIds": [
+            "western-owner-manual"
+          ]
+        },
+        {
+          "text": "Ballast and vehicle preparation belong in that exact application review. The quote should identify the applicable manufacturer requirements and any conditions that must be satisfied. Treat a change of truck, body or spreader as a reason to review the package again rather than carrying an old approval forward."
+        }
+      ]
+    },
+    {
+      "id": "mount-electrical",
+      "heading": "What does the mounting and electrical package include?",
+      "paragraphs": [
+        {
+          "text": "Both models use WESTERN’s UltraMount 2 attachment system. Truck-side mounting and electrical requirements still need to match the exact vehicle and equipment generation.",
+          "sourceIds": [
+            "western-product",
+            "western-mount"
+          ]
+        },
+        {
+          "text": "Separate the plow assembly from the items that make it a complete truck installation. Ask the quote to identify the vehicle mount, required electrical components, controller, lighting provisions and any selected accessories. A single installed price can be convenient, but its supporting list should show what is included, what is retained and what remains to be ordered."
+        },
+        {
+          "text": "WESTERN’s current product offering specifies a choice of NIGHTHAWK LED or Dual-Halogen headlights, plus CabCommand handheld or joystick control. Name the selected options in the quote.",
+          "sourceIds": [
+            "western-product"
+          ]
+        },
+        {
+          "text": "Consider who will drive the truck and how the cab is used. Ask to review control placement, visibility of other instruments and the operator’s usual seated position. If several drivers share the vehicle, agree on a familiar layout and a consistent handover routine before the truck returns to work."
+        },
+        {
+          "text": "On a replacement project, request a component-by-component reuse decision. An existing WESTERN label, matching-looking connector or familiar controller is not enough information to price a conversion. Give the shop existing part numbers and photographs, and ask it to use the applicable manufacturer documents to confirm each proposed reuse.",
+          "sourceIds": [
+            "western-install-resources",
+            "western-electrical"
+          ]
+        },
+        {
+          "text": "The vehicle’s lighting configuration and other upfits should be recorded before parts are ordered. Discuss how the installation will coexist with spreader controls and other cab equipment, and where the driver can operate the equipment comfortably. The purpose is a complete installation plan; wiring routes, hydraulic procedures and fastening specifications belong to the exact manufacturer instructions used by the installer."
+        }
+      ]
+    },
+    {
+      "id": "quote-comparison",
+      "heading": "How do you compare two installation quotes fairly?",
+      "paragraphs": [
+        {
+          "text": "Give each shop the same truck sheet and route description. Ask for a ready-for-work scope with the following items made explicit:"
+        }
+      ],
+      "bullets": [
+        "Exact plow model and part identifier, condition and applicable generation or serial range.",
+        "The vehicle application used for selection, plus any unresolved fit or operating-load conditions.",
+        "Mount, electrical, lighting and control components, with proposed reused parts separately identified.",
+        "Installation labour, setup, selected accessories and any vehicle repairs or preparation outside the base scope.",
+        "Commissioning, operator handover, the documents supplied and the point of contact for subsequent service.",
+        "A dated delivery estimate, the status of required parts and how warranty questions will be handled."
+      ],
+      "afterBulletsParagraphs": [
+        {
+          "text": "Ask for the price effect of unresolved items before comparing totals. A replacement harness, missing controller or additional vehicle work can change the decision after an apparently simple comparison. Request written approval before the scope expands so there is a clear record of why the work was needed."
+        },
+        {
+          "text": "Separate catalog availability from a shop’s actual supply position. A listing establishes neither local stock nor an installation slot. Confirm the exact configuration, expected arrival and appointment directly, especially when the truck is committed to an upcoming contract."
+        },
+        {
+          "text": "Use WESTERN’s dealer locator when you need to confirm a manufacturer-listed point of contact. Ask that business directly about installation and service capacity; the locator alone does not establish an appointment, local inventory or the scope of work a particular shop will accept.",
+          "sourceIds": [
+            "western-dealers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parts-service",
+      "heading": "Which parts and service questions belong in the purchase decision?",
+      "paragraphs": [
+        {
+          "text": "Use WESTERN’s model- and generation-specific parts resources when building the service list. Record the installed plow’s identification and retain the corresponding diagrams with the truck file.",
+          "sourceIds": [
+            "western-parts",
+            "western-parts-finder"
+          ]
+        },
+        {
+          "text": "Ask the servicing shop to identify the wear components and consumables relevant to that assembly, with exact part numbers. Discuss cutting edges and their fasteners, the applicable wing and pivot components, and the hydraulic and electrical service parts specified for the installed equipment. This is a parts-identification exercise, not a universal spare-parts shopping list."
+        },
+        {
+          "text": "Separate items you can sensibly keep available from repairs that require diagnosis and workshop time. A useful discussion asks what the shop recommends for your route, which parts it normally carries, what must be ordered and how a failed component would be identified. Confirm stock and lead times at the time of purchase."
+        },
+        {
+          "text": "Include the truck-side equipment in the service file. Keeping blade information while losing the mount or harness identity makes a later repair harder to scope. Save the invoice, application record, manuals and photos of identification labels together. When another truck is added to the fleet, that record also helps expose differences that the shared WIDE-OUT name might conceal."
+        }
+      ]
+    },
+    {
+      "id": "alternatives",
+      "heading": "When should you price a different blade or truck?",
+      "paragraphs": [
+        {
+          "text": "The decision need not stay between these two models. If the proposed truck fails the exact application review, choose another manufacturer-approved combination. If the truck qualifies but the route rarely allows a wide configuration, ask what a simpler or smaller approved blade would change in cost, manoeuvring and service needs."
+        }
+      ],
+      "bullets": [
+        "For a mixed fleet, assign equipment around the complete working load. A truck carrying substantial rear equipment may have different constraints from an otherwise similar truck used only for plowing.",
+        "For a route with one broad property and many confined stops, compare a separate vehicle assignment with fitting every truck for the largest site. Include travel and crew coordination in that comparison.",
+        "For a business adding its first expandable blade, include operator familiarisation and parts support in the decision. An equipment change should have a clear job to do and a workable service plan."
+      ]
+    },
+    {
+      "id": "used-equipment",
+      "heading": "What changes when you buy a used WIDE-OUT?",
+      "paragraphs": [
+        {
+          "text": "Start with identification and completeness. Request clear photographs of the manufacturer’s model and serial information, the included assemblies and the truck-side parts being offered. Establish whether the seller’s package includes a controller and vehicle equipment, then have an installer assess what applies to your truck."
+        },
+        {
+          "text": "Arrange an inspection that addresses structural condition, wear, operation and any previous repairs. Visible rust, a damaged edge or a repaired wing is a reason to ask a specific question, not enough evidence to diagnose the entire plow remotely. Request a written assessment and a price for the work required to make the proposed package serviceable."
+        },
+        {
+          "text": "Compare the completed project cost with a complete alternative quote. Include missing components, refurbishment, fitting and the value of downtime while parts are sourced. A low purchase price has limited meaning until the equipment can be matched to the truck and the remaining work is known."
+        }
+      ]
+    },
+    {
+      "id": "handover",
+      "heading": "What should you have before the truck enters service?",
+      "paragraphs": [
+        {
+          "text": "Arrange a documented handover with the installer. Ask it to confirm the selected configuration, completed checks and any operating conditions attached to the application. Have the operator shown the manufacturer’s controls, attachment process, transport guidance and inspection requirements using the correct owner’s manual.",
+          "sourceIds": [
+            "western-owner-manual"
+          ]
+        },
+        {
+          "text": "Keep one practical handover pack: final component list, manufacturer documents, application notes, service contacts and the procedure for reporting a problem. Record who supplied the plow and who handles vehicle-side work so a mid-storm issue reaches the right person promptly."
+        },
+        {
+          "text": "Before committing the package to a new property, compare the completed truck with the route survey. Confirm access, turning space and snow-placement arrangements with the customer. That final check connects the equipment purchase to the actual service plan and gives the driver a clear account of where each configuration is intended to be used."
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "wide-out-model-comparison",
+      "caption": "WESTERN’s current specifications; widths vary by configuration.",
+      "columns": [
+        "Specification",
+        "WIDE-OUT",
+        "WIDE-OUT XL"
+      ],
+      "rows": [
+        [
+          "Model identifier",
+          "85810-1",
+          "85850-1"
+        ],
+        [
+          "Retracted blade width",
+          "8 ft",
+          "8 ft 6 in"
+        ],
+        [
+          "Expanded blade width",
+          "10 ft",
+          "11 ft"
+        ],
+        [
+          "Scoop blade width",
+          "8 ft 10 in",
+          "9 ft 10 in"
+        ],
+        [
+          "Full-angle plowing width, retracted",
+          "7 ft 2 in",
+          "7 ft 11 in"
+        ],
+        [
+          "Full-angle plowing width, expanded",
+          "9 ft",
+          "10 ft 6 in"
+        ],
+        [
+          "Full-angle plowing width, scoop",
+          "7 ft 11 in",
+          "9 ft 6 in"
+        ],
+        [
+          "Published plow weight; vehicle mount excluded",
+          "1,057 lb",
+          "1,120 lb"
+        ],
+        [
+          "Manufacturer truck-class listing",
+          "Class 2–5",
+          "Class 2–6"
+        ]
+      ],
+      "sourceIds": [
+        "western-current-specs"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will either model fit my three-quarter-ton or one-ton pickup?",
+      "answer": "A weight-class description is insufficient. Use the exact vehicle configuration in WESTERN QuickMatch, then have the installer confirm the required equipment and loaded-vehicle conditions. Supply the ratings, upfit details and intended operating load with the enquiry.",
+      "sourceIds": [
+        "western-quickmatch"
+      ]
+    },
+    {
+      "question": "Is maximum expanded width the same as clearing width when angled?",
+      "answer": "Use the full-angle rows for angled work and the blade-width rows for the specified configuration. Assess the complete truck’s access and turning space separately.",
+      "sourceIds": [
+        "western-current-specs"
+      ]
+    },
+    {
+      "question": "Can I keep my existing mount, controller and wiring?",
+      "answer": "Have the installer identify each existing component and check it against the manufacturer’s application documents for the proposed package. Request a written list of retained and replaced parts before approving the conversion.",
+      "sourceIds": [
+        "western-install-resources"
+      ]
+    },
+    {
+      "question": "What is the most useful information to send with a quote request?",
+      "answer": "Send the truck sheet, clear equipment-identification photos and a short route survey showing access constraints and snow-storage locations. State whether the truck also carries a spreader and whether the quote should cover a new installation, replacement or used-plow conversion."
+    }
+  ],
+  "sources": [
+    {
+      "id": "western-current-specs",
+      "title": "WESTERN: WIDE-OUT and WIDE-OUT XL current specification sheet",
+      "url": "https://westernplows.com/print_specs.php?brand=western&product=wide-out-wide-out-xl-specs"
+    },
+    {
+      "id": "western-product",
+      "title": "WESTERN: WIDE-OUT and WIDE-OUT XL product page",
+      "url": "https://westernplows.com/products/wide-out-wide-out-xl/"
+    },
+    {
+      "id": "western-quickmatch",
+      "title": "WESTERN QuickMatch: exact vehicle application selection",
+      "url": "https://resources.westernplows.com/quick-match/plow/step1"
+    },
+    {
+      "id": "western-mount",
+      "title": "WESTERN: UltraMount 2 attachment system",
+      "url": "https://westernplows.com/ultramount-2-snowplow-mounting-system/"
+    },
+    {
+      "id": "western-install-resources",
+      "title": "WESTERN: WIDE-OUT installation-instruction selector",
+      "url": "https://westernplows.com/document-library/search-results/?LitProdSubType=ExpBlade&LitModel=WIDE_OUT&LitDocType=II&LitLanguage=EN"
+    },
+    {
+      "id": "western-owner-manual",
+      "title": "WESTERN: WIDE-OUT owner’s-manual selector",
+      "url": "https://westernplows.com/document-library/search-results/?LitDocType=OM&LitLanguage=EN&LitModel=WIDE_OUT&LitProdSubType=ExpBlade"
+    },
+    {
+      "id": "western-parts",
+      "title": "WESTERN: WIDE-OUT parts-document selector",
+      "url": "https://westernplows.com/document-library/search-results/?LitDocType=PL&LitLanguage=EN&LitModel=WIDE_OUT&LitProdSubType=ExpBlade"
+    },
+    {
+      "id": "western-parts-finder",
+      "title": "WESTERN Parts Finder",
+      "url": "https://resources.westernplows.com/parts-finder/"
+    },
+    {
+      "id": "western-dealers",
+      "title": "WESTERN dealer locator",
+      "url": "https://westernplows.com/dealers/"
+    },
+    {
+      "id": "western-electrical",
+      "title": "WESTERN FLEET FLEX electrical system",
+      "url": "https://westernplows.com/fleet-flex-electrical/"
+    }
+  ],
+  "editorialNotes": {
+    "readyForRendering": true,
+    "pendingSourceIds": [],
+    "currentSpecWeightsOnly": true,
+    "includeRecruitmentBanner": true,
+    "installerAssociation": null,
+    "imageClaims": "Verified original WESTERN family photograph, captioned as one WIDE-OUT-family plow; exact XL variant is not established.",
+    "publicationDateLocal": "2026-12-12",
+    "sourceAuthority": "Exact current figures verified by manufacturer research and root review. Use current specification sheet weights; older manual/brochure weights differ.",
+    "manualSelection": "Durable model selectors are supplied; no dated PDF is labelled the latest revision. Exact model/serial and vehicle application govern installation and parts.",
+    "rendererNote": "Render afterTableParagraphs immediately after the referenced table, and afterBulletsParagraphs immediately after bullets. Keep source links adjacent to the associated text. Specs and FAQ do not claim universal vehicle compatibility.",
+    "bodyWordCount": 1905,
+    "citedBlockWordCounts": {
+      "western-quickmatch": 148,
+      "western-current-specs": 155,
+      "western-owner-manual": 95,
+      "western-product": 49,
+      "western-mount": 23,
+      "western-install-resources": 80,
+      "western-electrical": 48,
+      "western-dealers": 43,
+      "western-parts": 26,
+      "western-parts-finder": 26
+    }
+  }
+}

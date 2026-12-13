@@ -19,5 +19,15 @@
     "source": "https://fisherplows.com/wp-content/uploads/sites/2/2021/08/EZ-V_GalleryImage13.jpeg",
     "sha256": "bebbf3fd58621e6705a1f9d604b6e34373fd1aeaaf8c2884bdd8b930df61903e",
     "credit": "FISHER / Douglas Dynamics \u2014 EZ-V product photograph"
+  },
+  {
+    "path": "public/brand/western-wide-out-official-action.jpeg",
+    "source": "https://westernplows.com/wp-content/uploads/2021/05/wide-out-flared-adjustable-wing-snowplow-15-scaled-1.jpeg",
+    "sourcePage": "https://westernplows.com/products/wide-out-wide-out-xl/",
+    "sha256": "e0dfb5749632521c55a5da08025b8d8e31384ed8cbb185f2318e1e93faf6f950",
+    "credit": "WESTERN Products / Douglas Dynamics \u2014 WIDE-OUT family photograph; exact XL variant unconfirmed",
+    "width": 2048,
+    "height": 1366,
+    "transformation": "Original source bytes retained; contain display only"
   }
 ]
