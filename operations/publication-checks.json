@@ -356,6 +356,23 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/48454154955",
       "loadedCommit": "9de88d85fcaf49f100917bbacc4121f235c0d71d",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "western-wide-out-vs-wide-out-xl-truck-fit-installation",
+        "title": "WESTERN WIDE-OUT vs WIDE-OUT XL: Truck Fit, Working Width and Installation Planning",
+        "url": "https://www.plowinstallations.com/guides/western-wide-out-vs-wide-out-xl-truck-fit-installation/",
+        "publishedAt": "2026-12-12T16:13:31-08:00",
+        "image": "https://www.plowinstallations.com/brand/western-wide-out-official-action.jpeg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-13T00:16:34.518558+00:00",
+        "verifiedAt": "2026-12-13T00:16:34.518574+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/49044693048",
+      "loadedCommit": "5321f4e46d929f994fc7cf67991218d85a6fbe72",
+      "siteSopVersion": 8
     }
   ]
 }
