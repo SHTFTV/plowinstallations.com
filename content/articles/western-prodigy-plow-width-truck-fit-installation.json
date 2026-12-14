@@ -1,0 +1,405 @@
+{
+  "id": "western-prodigy-plow-width-truck-fit-installation",
+  "slug": "western-prodigy-plow-width-truck-fit-installation",
+  "schemaVersion": 1,
+  "title": "WESTERN PRODIGY plow width, truck fit and installation costs",
+  "url": "https://www.plowinstallations.com/guides/western-prodigy-plow-width-truck-fit-installation/",
+  "publishedAt": "2026-12-14T11:03:12-07:00",
+  "author": "PlowInstallations Editorial",
+  "publisher": "PlowInstallations",
+  "featuredImage": {
+    "path": "/brand/western-prodigy-route-guide.jpg",
+    "sourceUrl": "https://westernplows.com/wp-content/uploads/2021/05/prodigy-multi-position-wing-snowplow-3.jpeg",
+    "sourcePage": "https://westernplows.com/products/prodigy/",
+    "width": 1600,
+    "height": 900,
+    "sha256": "4782fe3e0f98285e70e0b84bfe580122393bd32eec192f8f837ad56824caf971",
+    "credit": "WESTERN Products / Douglas Dynamics",
+    "caption": "Manufacturer photograph of the WESTERN PRODIGY with a width comparison by PlowInstallations.",
+    "alt": "Red WESTERN PRODIGY on a grey pickup moving snow beside a comparison of its three published widths."
+  },
+  "description": "Compare the three WESTERN PRODIGY widths, check truck fit and price a complete installation with the mount, electrical package and wing wear parts.",
+  "deck": "A 32-foot loading court takes at least five full-angle passes on paper. Here is how to use that detail when choosing a plow and comparing installation quotes.",
+  "sourceReviewed": "2026-12-14",
+  "editorialScope": "Independent route planning and buying guide based on WESTERN specifications. All examples are hypothetical. Contact the dealer for current vehicle fit and service.",
+  "directAnswer": {
+    "text": "Use 7 ft 10 in for the full-angle plowing width, 8 ft 7 in for scoop and 9 ft 8 in for the blade with the wings pinned straight. Ask the installer to confirm the exact truck application and quote the entire installed package. The published 911 lb figure excludes the mount.",
+    "sourceIds": [
+      "spec",
+      "match"
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-a-32-foot-loading-court-changes-the-comparison",
+      "heading": "Why a 32-foot loading court changes the comparison",
+      "paragraphs": [
+        {
+          "text": "A contractor is pricing a route with a loading court behind a strip of shops. The court measures 32 feet across. A truck can push straight toward the back on some nights. On delivery mornings the centre bays have to stay clear, so the bid also has to account for moving snow to one side. Which of the three widths in the WESTERN PRODIGY brochure belongs on the estimate?",
+          "sourceIds": [
+            "spec",
+            "product"
+          ]
+        },
+        {
+          "text": "Write the court width as 384 inches. WESTERN lists 103 inches in scoop. Four nominal strips cover 412 inches, leaving a total of 28 inches to absorb overlap and any loss at the edges. That is a small margin across an entire court. At full angle the published plowing width drops to 94 inches. Four strips cover only 376 inches. Even before accounting for overlap, eight inches remain.",
+          "sourceIds": [
+            "spec",
+            "product"
+          ]
+        },
+        {
+          "text": "That makes five the mathematical minimum in the angled example. It is easy to miss this extra pass when a quote starts with the largest width on the sheet. The 116-inch figure describes the wings pinned straight. It does not describe the area cleared on a full-angle pass. The difference matters every time the route brings the truck back to the same property.",
+          "sourceIds": [
+            "spec",
+            "product"
+          ]
+        },
+        {
+          "text": "These figures are a planning illustration. Snow depth, surface conditions, overlap, traffic, parked vehicles, turning space and the location of the pile all affect the work. A drawing can rule out an optimistic estimate. It cannot tell you how many minutes an operator will need on a particular night.",
+          "sourceIds": [
+            "spec",
+            "product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-the-automatic-wings-change-for-the-driver",
+      "heading": "What the automatic wings change for the driver",
+      "paragraphs": [
+        {
+          "text": "The PRODIGY is a steel winged plow. The wings respond mechanically as the operator changes the angle of the blade. WESTERN describes the transition from a scoop for carrying snow to an angled configuration for windrowing. The operator uses the blade controls without a separate command to position each wing.",
+          "sourceIds": [
+            "product"
+          ]
+        },
+        {
+          "text": "Imagine two accounts on the same block. One has a row of short pushes from parking stalls toward a collection area. The other has a long drive with room to move snow to the side. Those are the two tasks to bring to a dealer demonstration. Watch where the snow goes at the ends of the blade when the operator changes from carrying it to putting it in a windrow.",
+          "sourceIds": [
+            "product"
+          ]
+        },
+        {
+          "text": "Now consider a third account with islands, narrow parking lanes and a collection point tucked behind a loading dock. If the operator often wants to move one wing independently while keeping the blade at the same angle, write down the specific manoeuvre. Ask the dealer to show how the PRODIGY would handle it and compare that demonstration with an adjustable-wing model.",
+          "sourceIds": [
+            "product"
+          ]
+        },
+        {
+          "text": "An automatic wing is a good reason to look at the plow when several drivers share a truck. Ask each driver to describe the most awkward property on the route. The person who regularly clears the back entrance might identify a limitation that never appears during a demonstration in an open dealer yard.",
+          "sourceIds": [
+            "product"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "measure-the-trip-between-pushes",
+      "heading": "Measure the trip between pushes",
+      "paragraphs": [
+        {
+          "text": "A property manager can often supply a plan of the paved area. Take a separate set of notes for the places where the truck has to move between work areas. A gate, a bend around a building and the return lane beside a row of parked vehicles may determine whether the same truck can service the whole contract.",
+          "sourceIds": [
+            "spec"
+          ]
+        },
+        {
+          "text": "For each restriction, record the clear opening, the direction of approach and what sits immediately beyond it. Include a view looking back out. A driver who can approach an entrance straight on from the street might have to turn sharply when leaving the property. Mark any area the customer expects to remain open during service.",
+          "sourceIds": [
+            "spec"
+          ]
+        },
+        {
+          "text": "Ask the installer to explain the difference between the working width in the table and the physical envelope of the installed equipment in the configuration being considered. Mirrors, blade ends, the path around a corner and the length added to the truck all belong in that discussion. Do not use 7 feet 10 inches as a gate clearance specification.",
+          "sourceIds": [
+            "spec"
+          ]
+        },
+        {
+          "text": "For a Lower Mainland strata, the useful photograph may be the one taken at the busiest time of day. An empty visitor stall on a site plan may have a vehicle in it during every early morning visit. Ask the property manager where displaced snow can remain after the first storm and how much of that area will be available for the next visit.",
+          "sourceIds": [
+            "spec"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "get-an-application-result-for-the-truck-in-your-yard",
+      "heading": "Get an application result for the truck in your yard",
+      "paragraphs": [
+        {
+          "text": "The broad truck range on WESTERN’s specification sheet is Class 2 through 5. Treat that as the beginning of a conversation. A pickup model name can cover different engines, wheelbases, cab configurations, front axle ratings and manufacturer equipment packages. A fit result for another truck in the fleet is a weak basis for ordering parts.",
+          "sourceIds": [
+            "match",
+            "spec"
+          ]
+        },
+        {
+          "text": "Send the installer the model year, make, model, drive configuration, engine, cab, bed and wheelbase. Include the relevant manufacturer rating information, any factory snowplow preparation package and a description of modifications. A clear photo of the front of the truck helps the shop see equipment that may share the space needed for the mount.",
+          "sourceIds": [
+            "match",
+            "spec"
+          ]
+        },
+        {
+          "text": "Describe the truck as it will work. List a spreader, service body, toolboxes, fuel tank, racks, permanently carried tools and other equipment. Tell the shop which items are seasonal. A vehicle used for landscaping in summer may be set up quite differently by the time the first route starts in December.",
+          "sourceIds": [
+            "match",
+            "spec"
+          ]
+        },
+        {
+          "text": "Ask for the current WESTERN Quick Match result for that exact vehicle and a written identification of the plow, mount and equipment package being quoted. If the application cannot be confirmed, resolve it with the dealer and vehicle manufacturer before ordering. An attractive price on a used blade does not determine truck compatibility.",
+          "sourceIds": [
+            "match",
+            "spec"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-the-911-pound-figure-leaves-out",
+      "heading": "What the 911-pound figure leaves out",
+      "paragraphs": [
+        {
+          "text": "The official sheet identifies model 57700 and gives an approximate weight of 911 pounds without the mount. That tells a buyer why a weight discussion belongs in the quote. It does not provide an installed weight for the truck, a front axle load or a prescription for ballast.",
+          "sourceIds": [
+            "spec",
+            "match"
+          ]
+        },
+        {
+          "text": "Ask the installer how the complete truck will be assessed with the mount, plow, occupants, fuel, tools and the intended material load. Have the shop explain which vehicle and axle limits apply and what documentation it will supply. If scale weights are needed, establish who arranges them and which working configurations the readings will represent.",
+          "sourceIds": [
+            "spec",
+            "match"
+          ]
+        },
+        {
+          "text": "A fleet that moves a spreader between trucks should describe that practice before the quote is finalized. A check based on one combination leaves questions about the second vehicle. Request the applicable manufacturer requirements for each approved configuration, including any specified ballast and restrictions. Keep those records with the corresponding unit number.",
+          "sourceIds": [
+            "spec",
+            "match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "break-the-installation-price-into-four-lines",
+      "heading": "Break the installation price into four lines",
+      "paragraphs": [
+        {
+          "text": "First, identify the plow assembly. Record the model, whether the unit is new or used, which controller is included and the condition of any reused hardware. The product name on a classified listing is a starting point. Ask for identifying information from the actual equipment so the installer can select the correct documentation.",
+          "sourceIds": [
+            "product",
+            "match"
+          ]
+        },
+        {
+          "text": "Second, separate the truck-side mounting equipment. WESTERN lists the UltraMount 2 system for the truck application. Ask for the specific vehicle mount, related hardware and shop labour in the estimate. For a truck with an existing mount, request an inspection and a clear list of what can be retained. Include any required removal work and the disposition of old parts.",
+          "sourceIds": [
+            "product",
+            "match"
+          ]
+        },
+        {
+          "text": "Third, identify the electrical and lighting package. The wing movement is mechanical, but the installed system still needs compatible truck-side equipment. Have the shop list the harnesses, control components, lighting interface and any application-specific items it is supplying. Ask whether the price includes diagnosing old wiring and resolving any conflicts with existing accessories.",
+          "sourceIds": [
+            "product",
+            "match"
+          ]
+        },
+        {
+          "text": "Fourth, price the handover. Specify who will demonstrate the equipment, confirm the completed installation against the current instructions and provide the operator information. Ask whether the shop will record the part numbers and serial numbers on the work order. That paperwork becomes particularly useful when a different driver calls for service after hours.",
+          "sourceIds": [
+            "product",
+            "match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-used-prodigy-needs-a-parts-conversation",
+      "heading": "A used PRODIGY needs a parts conversation",
+      "paragraphs": [
+        {
+          "text": "A seller may describe a plow as having a new cutting edge. Ask which edge was replaced. WESTERN’s illustrated PRODIGY parts listing distinguishes the centre cutting edge from the wing cutting edges and the upper wear components. A receipt for one item leaves the condition of the others open.",
+          "sourceIds": [
+            "parts"
+          ]
+        },
+        {
+          "text": "On the published 42421-10 assembly drawing, item 2 is the centre cutting edge, part 49799. Item 7 is the wing cutting edge kit, part 42383. Item 25 identifies the wing top wear strip, part 43528. These references help a buyer and a parts counter discuss the same illustration. Have the dealer match the actual serial number and any superseded parts before placing an order.",
+          "sourceIds": [
+            "parts"
+          ]
+        },
+        {
+          "text": "Ask a shop to inspect the used assembly and quote any work it considers necessary before the first paid route. Request separate prices for the centre edge, wing wear items and labour where relevant. If the seller includes a pile of loose hardware or a controller, ask the installer to identify what is usable on the destination truck.",
+          "sourceIds": [
+            "parts"
+          ]
+        },
+        {
+          "text": "Availability deserves its own question. Which of those wear parts are normally on the shelf, which have to come from a warehouse and what happens when an order misses the daily cutoff? A written estimate with part numbers lets another person in the office follow up without having the truck in front of them.",
+          "sourceIds": [
+            "parts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "put-a-dollar-figure-on-an-extra-return-trip",
+      "heading": "Put a dollar figure on an extra return trip",
+      "paragraphs": [
+        {
+          "text": "Consider a hypothetical operator with eight similar stops. Suppose observation on that route shows that an additional pass and repositioning take an average of 90 seconds at each stop. Across eight stops that adds 12 minutes per round. Three rounds in a storm bring the difference to 36 minutes.",
+          "sourceIds": []
+        },
+        {
+          "text": "At an illustrative internal truck-and-driver cost of $120 per hour, 36 minutes represents $72. The figure is an example in Canadian dollars, separate from what a contractor charges a customer. Change the time and cost to your own records. If only two properties have the extra pass, the same calculation falls to $18 per storm.",
+          "sourceIds": []
+        },
+        {
+          "text": "The value of the exercise is deciding where to spend time on a demonstration. If two difficult stops dominate the difference, ask the dealer to work through those layouts with you. If nearly every property involves the same carry and angled return, the operator’s ability to repeat that transition consistently may matter more to the business.",
+          "sourceIds": []
+        },
+        {
+          "text": "Compare a new installed package with a used setup over the same period. Include the initial inspection, any replacement truck components, expected wear work and the cost of taking the truck out of service. Give a promised trade-in credit its own line. Ask when the shop needs the vehicle and when it expects to return it ready for the agreed handover.",
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "a-request-you-can-send-to-two-installers",
+      "heading": "A request you can send to two installers",
+      "paragraphs": [
+        {
+          "text": "“We are comparing a WESTERN PRODIGY installation for the truck described in the attached vehicle sheet. Our route includes a 32-foot loading court, angled work beside occupied parking stalls and several short pushes to a collection area. Photos show the tightest entrance and where the truck has to turn. Please confirm the current application and identify any information you need before quoting.”",
+          "sourceIds": [
+            "match"
+          ]
+        },
+        {
+          "text": "“Please itemize the blade assembly, vehicle mount, electrical and lighting package, controller, labour and handover. Show any components you propose to reuse and what inspection is included. We would also like the loaded-vehicle review, applicable manufacturer requirements, local parts availability and the first available installation date. Please flag anything that could change the price once the truck is at your shop.”",
+          "sourceIds": [
+            "match"
+          ]
+        },
+        {
+          "text": "Send both installers the same photographs and vehicle details. If one recommends a different model, ask which part of the route or truck application drove that recommendation. A specific answer gives you something to verify at the demonstration. Keep the written application result, final scope and any exclusions together when comparing deposits and delivery dates.",
+          "sourceIds": [
+            "match"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-check-when-the-truck-comes-back",
+      "heading": "What to check when the truck comes back",
+      "paragraphs": [
+        {
+          "text": "Arrange for the regular driver to attend the handover. Ask the installer to demonstrate the blade positions, explain the limits of the fitted equipment and walk through the manufacturer’s operator material. Make sure the driver knows where to find the correct manual and whom to call if the equipment behaves differently from the demonstration.",
+          "sourceIds": []
+        },
+        {
+          "text": "Before leaving, compare the invoice with the parts and labour list in the accepted estimate. Record the shop contact, warranty process and any follow-up appointment. Photograph the identification labels for the fleet record and keep the application result with the vehicle file. Those few minutes can save a lot of guessing when the next truck needs attention.",
+          "sourceIds": []
+        },
+        {
+          "text": "After the first few visits, compare actual times at the loading court with the original estimate. Note which areas required an extra pass, where the truck spent time turning and whether the available storage area changed. That short record is more useful for the next equipment purchase than the widest number on a specification sheet.",
+          "sourceIds": []
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "prodigy-widths",
+      "caption": "WESTERN PRODIGY model 57700",
+      "columns": [
+        "Configuration",
+        "Published width",
+        "What the number describes"
+      ],
+      "rows": [
+        [
+          "Full angle",
+          "7 ft 10 in · 94 in",
+          "Plowing width for an angled pass"
+        ],
+        [
+          "Scoop",
+          "8 ft 7 in · 103 in",
+          "Width in the carrying position"
+        ],
+        [
+          "Wings pinned straight",
+          "9 ft 8 in · 116 in",
+          "Blade width with the wings pinned"
+        ]
+      ],
+      "sourceIds": [
+        "spec"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How wide is the WESTERN PRODIGY at full angle?",
+      "answer": "WESTERN lists a full-angle plowing width of 7 ft 10 in for model 57700. The scoop width is 8 ft 7 in."
+    },
+    {
+      "question": "Can I control the wings separately?",
+      "answer": "The PRODIGY wings respond mechanically as the blade angles. Ask for a demonstration if your route calls for independent wing positioning."
+    },
+    {
+      "question": "Will the PRODIGY fit my pickup?",
+      "answer": "Start with WESTERN Quick Match and have a dealer confirm the complete vehicle configuration, mount, electrical package and loaded weight review. A truck class alone cannot confirm fit."
+    },
+    {
+      "question": "Does the 911 lb figure include the mount?",
+      "answer": "No. It is the approximate weight without the mount. Ask for the weight of the complete proposed equipment and an assessment of the loaded truck."
+    },
+    {
+      "question": "What should a used plow quote include?",
+      "answer": "Ask for a condition assessment, a list of compatible reusable components and separate pricing for any missing truck hardware, lighting, controls, cutting edges and wing wear items."
+    }
+  ],
+  "sources": [
+    {
+      "id": "spec",
+      "title": "PRODIGY model 57700 specification sheet",
+      "url": "https://westernplows.com/print_specs.php?brand=western&product=prodigy-specs"
+    },
+    {
+      "id": "product",
+      "title": "PRODIGY wing operation and gallery",
+      "url": "https://westernplows.com/products/prodigy/"
+    },
+    {
+      "id": "parts",
+      "title": "Illustrated parts list 42421-10",
+      "url": "https://resources.westernplows.com/parts-finder/summary/mt-western-winged-snowplow-prodigy-42421-10"
+    },
+    {
+      "id": "match",
+      "title": "WESTERN Quick Match vehicle selector",
+      "url": "https://resources.westernplows.com/quick-match/plow/step1"
+    },
+    {
+      "id": "dealer",
+      "title": "Find a WESTERN dealer",
+      "url": "https://westernplows.com/dealers/"
+    }
+  ],
+  "editorialNotes": {
+    "readyForRendering": true,
+    "pendingSourceIds": [],
+    "includeRecruitmentBanner": true,
+    "installerAssociation": null,
+    "publicationDateLocal": "2026-12-14",
+    "imageClaims": "Manufacturer photograph of the WESTERN PRODIGY with a width comparison by PlowInstallations."
+  }
+}
