@@ -373,6 +373,23 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/49044693048",
       "loadedCommit": "5321f4e46d929f994fc7cf67991218d85a6fbe72",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "western-prodigy-plow-width-truck-fit-installation",
+        "title": "WESTERN PRODIGY plow width, truck fit and installation costs",
+        "url": "https://www.plowinstallations.com/guides/western-prodigy-plow-width-truck-fit-installation/",
+        "publishedAt": "2026-12-14T11:03:12-07:00",
+        "image": "https://www.plowinstallations.com/brand/western-prodigy-route-guide.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-14T18:04:02.353703+00:00",
+        "verifiedAt": "2026-12-14T18:04:02.353720+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/49355411257",
+      "loadedCommit": "8c9ef62c19c5055d584a07835676262e36462053",
+      "siteSopVersion": 8
     }
   ]
 }
