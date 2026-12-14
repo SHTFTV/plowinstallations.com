@@ -102,7 +102,7 @@ export default function App() {
       <PlowWowPromo />
       <KongPromo />
 
-      <footer className="pi-network-footer"><div><strong>PlowInstallations · Installer network</strong><p>Independent installers, equipment guides and shop profiles across cities.</p></div><nav aria-label="Footer navigation"><a href="/installers/">Find an installer</a><a href="/guides/">Equipment guides</a><a href="https://www.industryarmymarketing.com/">Industry Army Marketing ↗</a></nav><p>© {new Date().getFullYear()} PlowInstallations</p></footer>
+      <footer className="pi-network-footer"><div><strong>PlowInstallations · Installer network</strong><p>Independent installers, equipment guides and shop profiles across cities.</p></div><nav aria-label="Footer navigation"><a href="/installers/">Find an installer</a><a href="/guides/">Equipment guides</a><a rel="nofollow" href="https://www.industryarmymarketing.com/">Powered by Industry Army Marketing</a></nav><p>© {new Date().getFullYear()} PlowInstallations</p></footer>
     </div>
   );
 }
