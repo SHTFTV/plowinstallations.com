@@ -390,6 +390,23 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/49355411257",
       "loadedCommit": "8c9ef62c19c5055d584a07835676262e36462053",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "what-to-write-down-before-booking-a-snow-plow-upfit",
+        "title": "What to write down before booking a snow-plow upfit",
+        "url": "https://www.plowinstallations.com/guides/what-to-write-down-before-booking-a-snow-plow-upfit/",
+        "publishedAt": "2026-12-15T13:40:00-08:00",
+        "image": "https://www.plowinstallations.com/brand/snow-plow-upfit-booking-notes.png"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-15T22:07:58.933419+00:00",
+        "verifiedAt": "2026-12-15T22:07:58.933432+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/49659465853",
+      "loadedCommit": "b0a6249c46a48919b1057d31312bb03fe90ab656",
+      "siteSopVersion": 8
     }
   ]
 }
