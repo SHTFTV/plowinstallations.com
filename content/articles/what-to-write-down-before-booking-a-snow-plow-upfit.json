@@ -1,0 +1,309 @@
+{
+  "id": "what-to-write-down-before-booking-a-snow-plow-upfit",
+  "slug": "what-to-write-down-before-booking-a-snow-plow-upfit",
+  "schemaVersion": 1,
+  "title": "What to write down before booking a snow-plow upfit",
+  "url": "https://www.plowinstallations.com/guides/what-to-write-down-before-booking-a-snow-plow-upfit/",
+  "publishedAt": "2026-12-15T13:40:00-08:00",
+  "displayDate": "December 15, 2026",
+  "timezone": "America/Vancouver",
+  "author": "PlowInstallations Editorial",
+  "publisher": "PlowInstallations",
+  "featuredImage": {
+    "path": "/brand/snow-plow-upfit-booking-notes.png",
+    "width": 1600,
+    "height": 900,
+    "sha256": "e524508b2bd79389c2fc1c25de70d6083264f58633825b81b00b20b3b9f52331",
+    "credit": "Original PlowInstallations.com editorial diagram",
+    "caption": "Original PlowInstallations.com editorial diagram of the notes to gather before booking a snow-plow upfit. Not a manufacturer photograph, and not a wiring or mounting drawing.",
+    "alt": "Editorial diagram of five notes to write down before booking a snow-plow upfit: truck year, the GVWR on the label, the existing hitch or bumper, the connector you can see, and the plow being asked about."
+  },
+  "description": "Five notes to send before a snow-plow upfit quote: truck year, the GVWR on the certification label, the hitch or bumper already fitted, the connector you can see, and the plow you are asking about.",
+  "deck": "A shop can open a quote from clear notes and photos. This is the list to send. It is not a wiring, hydraulic, or frame procedure.",
+  "sourceReviewed": "2026-12-15",
+  "editorialScope": "Questions for a shop before a snow-plow upfit is booked. No hydraulic, wiring, or frame-drilling procedure, and no model specifications beyond the label text reviewed on December 15, 2026.",
+  "directAnswer": {
+    "text": "Write down the truck year, the GVWR printed on the compliance or certification label, the hitch or bumper already on the front, the electrical connector you can see, and the plow you want quoted. Photograph each one and send that set to the shop. Leave the hydraulics, the wiring, and the frame alone.",
+    "sourceIds": [
+      "mvsr",
+      "cfr",
+      "nhtsa"
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-the-shop-asks-for-five-notes",
+      "heading": "Why the shop asks for five notes",
+      "paragraphs": [
+        {
+          "text": "A snow-plow upfit quote is a match between one truck, as it sits today, and one plow. The name on the tailgate is not that match. Before anyone talks about price, the installer needs the year you use for the truck, the weight rating printed on its label, whatever is already on the front, any electrical connector you can see, and the plow you actually want priced.",
+          "sourceIds": []
+        },
+        {
+          "text": "Those five notes are the whole job of this page. Write them down, photograph them, and send them. Then ask the shop what is still missing. Do not fill the gaps with a similar truck in the yard, a listing for a different blade, or a number you converted in your head.",
+          "sourceIds": []
+        },
+        {
+          "text": "Nothing below tells you how to connect a hydraulic line, run a wire, choose a fuse, or drill the frame. If a step would change the truck, it belongs to the installer who is quoting the work.",
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "write-the-truck-year-the-shop-can-look-up",
+      "heading": "Write the truck year the shop can look up",
+      "paragraphs": [
+        {
+          "text": "Write the model year the way you would say it when you renew the insurance: the year on the registration, or the year on a window label if you still have one. Then open the driver's door and copy the month and year of manufacture from the label.",
+          "sourceIds": [
+            "mvsr",
+            "cfr"
+          ]
+        },
+        {
+          "text": "Canada's Motor Vehicle Safety Regulations say the compliance label displays the month and year of the date of manufacture. The United States certification rule, 49 CFR 567.4, calls for the month and year of manufacture, described there as the time when work was completed at the place of main assembly. Write that date on its own line. It is not always the same as the model year you use for the truck. Label the two dates so the shop can tell them apart.",
+          "sourceIds": [
+            "mvsr",
+            "cfr"
+          ]
+        },
+        {
+          "text": "Add the make and model as they appear on the truck, the cab and the box or bed you can see, and two-wheel or four-wheel drive if you know that from the truck itself. If you are not sure, write \"not sure.\" A vehicle identification number is one of the items the Canadian compliance label and the U.S. certification label display. Copy it if you can read it. Do not decode it into options the label does not spell out.",
+          "sourceIds": [
+            "mvsr",
+            "cfr"
+          ]
+        },
+        {
+          "text": "If the truck was finished in more than one stage, or you can see an extra label, photograph every label. Canada's altered-vehicle rule uses the words \"THIS VEHICLE WAS ALTERED BY / CE VÉHICULE A ÉTÉ MODIFIÉ PAR\" or \"ALTERED BY / MODIFIÉ PAR,\" followed by the company name, and it can show a new gross vehicle weight rating where that rating differs from the original label. Copy each rating onto its own line and say which label it came from. Do not decide which label wins.",
+          "sourceIds": [
+            "mvsr",
+            "cfr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "copy-the-gvwr-from-the-label",
+      "heading": "Copy the GVWR from the label",
+      "paragraphs": [
+        {
+          "text": "The number to copy is the one the label names. Canada's regulations define gross vehicle weight rating, or GVWR, as the value specified by the vehicle manufacturer as the loaded weight of a single vehicle. On a truck, the compliance label shows that rating in kilograms, identified by the words Gross Vehicle Weight Rating and Poids nominal brut du véhicule, or by the abbreviations GVWR and PNBV.",
+          "sourceIds": [
+            "mvsr",
+            "cfr",
+            "nhtsa"
+          ]
+        },
+        {
+          "text": "The U.S. rule at 49 CFR 567.4 says the certification label contains \"Gross Vehicle Weight Rating\" or \"GVWR\" followed by the appropriate value in pounds. NHTSA's importation and certification FAQ says that for vehicles other than motorcycles or trailers, the certification label must be affixed to the hinge pillar, the door-latch post, or the door edge that meets the door-latch post, next to the driver's seating position. Canada's rule for a truck starts in the same kind of place: the hinge pillar, door latch post, or the door edge that meets the door latch post next to the driver's seating position. Other locations are allowed only where that place is impracticable.",
+          "sourceIds": [
+            "mvsr",
+            "cfr",
+            "nhtsa"
+          ]
+        },
+        {
+          "text": "Stand at the open driver's door and look at the door edge, the latch post, and the hinge pillar. People often call this the door sticker. Photograph the whole label, close enough that the GVWR or PNBV line is readable and wide enough that the shop can see which label it is. Copy the rating and the unit printed beside it. If the label says kilograms, leave it in kilograms. If it says pounds, leave it in pounds. Do not convert it, and do not subtract a plow, a passenger, or a load to see what is left. That arithmetic is not a fitment result.",
+          "sourceIds": [
+            "mvsr",
+            "cfr",
+            "nhtsa"
+          ]
+        },
+        {
+          "text": "The Canadian label also calls for a gross axle weight rating for each axle, listed from front to rear, unless that information is on the vehicle placard or a tire label named in the regulation. If you see more than one label in that door area, photograph each one and note which line says GVWR, PNBV, GAWR, or PNBE. Do not guess which figure belongs to the front axle. If a label is damaged or too small to read, say so. Do not borrow a number from a similar truck, and do not peel the label off. Both the Canadian attachment rule and 49 CFR 567.4 treat the label as permanently affixed.",
+          "sourceIds": [
+            "mvsr",
+            "cfr",
+            "nhtsa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "photograph-the-hitch-or-bumper-already-there",
+      "heading": "Photograph the hitch or bumper already there",
+      "paragraphs": [
+        {
+          "text": "Walk to the front of the truck and write what is there today. Useful notes are plain: factory bumper, a different bumper, a receiver, a plow mount already installed, a winch, a brush guard, extra lights, a block-heater cord, a cracked valence, or a bumper with nothing else on it. Take one photo from a few paces back, straight on, and a closer photo of anything that looks added. Include the headlights and a bit of the ground so the shop can see how the truck sits.",
+          "sourceIds": []
+        },
+        {
+          "text": "Ask whether that hardware can stay, has to come off, or has to be worked around, and ask whether removal is in the price. Do not unbolt, cut, heat, or drill anything to get a head start. A part you remove before the appointment is a part the shop cannot see in place.",
+          "sourceIds": []
+        },
+        {
+          "text": "If a plow mount is already on the truck, photograph any tag and copy the words you can read. Say whether you know which plow it last carried. If you do not know, write that. An old mount is a question for the shop. It is not evidence that the plow you want will attach to it.",
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "name-the-connector-you-can-see",
+      "heading": "Name the connector you can see",
+      "paragraphs": [
+        {
+          "text": "Look for a connector you can see without removing a panel or opening a harness. Places an owner can often point at are under the front bumper, near the grille, at the end of the frame, or a control mounted in the cab. You are recording what is visible. You are not tracing a circuit.",
+          "sourceIds": []
+        },
+        {
+          "text": "For each connector, note where it sits, whether anything is plugged into it, the colour of the housing if you can see one, and any words moulded or printed on it. Photograph it in place, then closer, with those words in focus. If the open end is already facing you, you may say how many cavities you can count. If a connector is plugged in, leave it plugged in and write \"plugged in; not opened.\"",
+          "sourceIds": []
+        },
+        {
+          "text": "If you cannot find a connector, write \"no connector visible from the front or the cab\" and send the photos anyway. That is a useful note. Do not probe pins, splice a wire, add a relay, or move a ground to make the photo look more complete. Do mention lights, a winch, a camera, or a controller that already uses the front of the truck. Describe them. Do not disconnect them.",
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "name-the-plow-you-are-asking-about",
+      "heading": "Name the plow you are asking about",
+      "paragraphs": [
+        {
+          "text": "Write the plow so a stranger could find the same one. If it is in your yard, photograph the blade from the front and from one end, plus any tag, plate, or stencil you can read. Copy the words on the equipment. If the seller used a name you did not read on the plow, put that name in quotation marks and keep it separate from the words on the metal. Say that you have not measured the blade.",
+          "sourceIds": []
+        },
+        {
+          "text": "If you are asking about a new plow from a brochure or a web page, send that page and the exact name printed on it. Do not upgrade the name to a model code you did not see. If two plows are in the conversation, make two notes. A quote for one blade does not cover the other.",
+          "sourceIds": []
+        },
+        {
+          "text": "Ask the shop to identify what the photos show and to say what is still unconfirmed: the mount, the electrical package, and whether the manufacturer lists that plow for this truck. An answer of \"we need the truck here to confirm\" is a real answer. It is better than a fitment guess built from the notes alone. This page does not publish plow weights, widths, or application charts, because those figures belong to the equipment in front of you and to the manufacturer's current lookup.",
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "a-note-you-can-send-before-you-book",
+      "heading": "A note you can send before you book",
+      "paragraphs": [
+        {
+          "text": "Send the same note and the same photos to every shop you ask. Fill the brackets. Delete a line rather than guessing it.",
+          "sourceIds": []
+        }
+      ],
+      "callout": "I would like a quote to upfit the plow described below on this truck. I have not removed parts, and I have not done any wiring or hydraulic work.\n\nTruck: [model year I use] [make] [model]. Manufacture month and year copied from the label: [month and year]. VIN, if I could read it: [VIN or not readable].\n\nGVWR copied from the label, with the unit printed beside it: [value and unit]. I copied it from: [compliance label, certification label, or alteration label].\n\nFront of the truck today: [bumper, hitch, mount, winch, lights, or nothing added]. Photos attached. I have not taken anything off.\n\nConnector I can see: [where it is, any words on it, or none visible]. I did not unplug it.\n\nPlow I am asking about: [words I could read on the equipment, or the seller's description in quotes]. Photos attached. I have not measured it.\n\nPlease tell me what else you need, what a quote would include, and what I should leave alone before I bring the truck in."
+    },
+    {
+      "id": "questions-to-ask-before-a-deposit",
+      "heading": "Questions to ask before a deposit",
+      "paragraphs": [
+        {
+          "text": "Ask which of the five notes is still too vague for the shop to open the manufacturer's current application lookup. Ask whether the bumper, hitch, or existing mount can stay, and whether taking something off is its own line on the estimate.",
+          "sourceIds": []
+        },
+        {
+          "text": "Ask the shop to name the plow, the mount, and the electrical package the price covers, and to name what is excluded. Ask which parts of the job they can discuss from the photos and which parts they will confirm only after the truck is there.",
+          "sourceIds": []
+        },
+        {
+          "text": "Ask what you should leave untouched until that visit. Ask when they need the truck, how they will tell you it is ready, and what they will show you at handover: the finished installation, the paperwork that identifies the equipment, and who to call if something does not match what they demonstrated. A deposit is for an agreed scope. It is not a reason to start cutting or wiring on your own while you wait for a bay.",
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "what-to-leave-alone",
+      "heading": "What to leave alone",
+      "paragraphs": [
+        {
+          "text": "Leave the frame, the bumper bolts, the hydraulic hoses, and the wiring alone. Do not drill, tap, splice, pin-fit, or \"just get the mount started.\" Do not disconnect a battery to hunt for a connector, and do not add a switch because a video showed one on another truck.",
+          "sourceIds": []
+        },
+        {
+          "text": "The notes on this page are questions and photographs for an installer. They do not say that any plow fits any truck, they do not give a ballast or axle-load calculation, and they do not replace the manufacturer's vehicle lookup or the shop's inspection. If the label, the front of the truck, and the plow disagree with the story you were told when you bought it, send the disagreement to the shop and let them sort it out.",
+          "sourceIds": []
+        }
+      ]
+    }
+  ],
+  "table": {
+    "caption": "What to write down before you ask for a snow-plow upfit quote",
+    "columns": [
+      "Note",
+      "Where you look",
+      "What you send",
+      "What you leave alone"
+    ],
+    "rows": [
+      [
+        "Truck year",
+        "The model year you use for the truck, and the manufacture month and year on the label",
+        "Both dates, labelled so the shop can tell them apart",
+        "Do not treat a class nickname as the year"
+      ],
+      [
+        "GVWR",
+        "The compliance or certification label at the driver's door edge, latch post, or hinge pillar",
+        "The printed rating, the unit beside it, and a photo of the whole label",
+        "Do not convert the number or subtract a plow weight"
+      ],
+      [
+        "Hitch or bumper",
+        "The front of the truck as it sits today",
+        "A straight-on photo and a closer photo of anything added",
+        "Do not unbolt, cut, or drill"
+      ],
+      [
+        "Connector you can see",
+        "A plug, socket, or cab control you can point at without opening a harness",
+        "Where it sits, any words on it, and a photo",
+        "Do not unplug, probe, or splice"
+      ],
+      [
+        "The plow",
+        "Words on the blade or tag, kept separate from a seller's description",
+        "Photos and the words you could actually read",
+        "Do not invent a model code or a measurement"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Where do I read the GVWR?",
+      "answer": "On a Canadian truck, start with the compliance label on the hinge pillar, door latch post, or door edge next to the driver. Copy the line identified as Gross Vehicle Weight Rating or GVWR, and Poids nominal brut du véhicule or PNBV, and keep the kilograms printed there. On a U.S. certification label, copy the GVWR line in pounds from that same kind of location. Photograph the label. If you also see an alteration label, copy any newer rating onto its own line."
+    },
+    {
+      "question": "Is the date on the door label my model year?",
+      "answer": "Not necessarily. The Canadian compliance label and the U.S. certification label show the month and year of manufacture. Write that date, and also write the model year you use for the truck. Label them separately."
+    },
+    {
+      "question": "Should I remove the bumper or hitch before the appointment?",
+      "answer": "No. Photograph what is on the truck and ask the shop whether the quote includes leaving it, removing it, or working around it."
+    },
+    {
+      "question": "What if I do not recognize the electrical connector?",
+      "answer": "Photograph it where it sits, copy any words on it, and say whether it is plugged in. Leave a mated connector alone. If you cannot see a connector, write that down. Do not open a harness to look for one."
+    },
+    {
+      "question": "Can the shop tell whether the plow fits from these notes?",
+      "answer": "The notes give the shop a place to start. Ask which parts of the application they can discuss from the photos and which parts they will confirm only with the truck and the manufacturer's current lookup. These notes are not a fitment approval."
+    }
+  ],
+  "sources": [
+    {
+      "id": "mvsr",
+      "title": "Motor Vehicle Safety Regulations (Canada), including the GVWR definition, compliance label, and altered-vehicle label",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1038/FullText.html"
+    },
+    {
+      "id": "cfr",
+      "title": "49 CFR 567.4, certification label requirements",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-567/section-567.4"
+    },
+    {
+      "id": "nhtsa",
+      "title": "NHTSA importation and certification FAQs",
+      "url": "https://www.nhtsa.gov/importing-vehicle/importation-and-certification-faqs-8"
+    }
+  ],
+  "editorialNotes": {
+    "readyForRendering": true,
+    "includeRecruitmentBanner": true,
+    "installerAssociation": null,
+    "publicationDateLocal": "2026-12-15",
+    "imageClaims": "Original PlowInstallations.com editorial diagram of the notes to gather before booking a snow-plow upfit. Not a manufacturer photograph, and not a wiring or mounting drawing."
+  }
+}
