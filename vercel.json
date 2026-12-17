@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/plowing-with-half-ton-trucks-limits-to-know/",
+      "destination": "/guides/plowing-with-half-ton-trucks-limits-to-know/index.html"
+    },
+    {
+      "source": "/guides/plowing-with-half-ton-trucks-limits-to-know",
+      "destination": "/guides/plowing-with-half-ton-trucks-limits-to-know/index.html"
+    },
+    {
       "source": "/guides/insurance-trucks-with-plows-bc/",
       "destination": "/guides/insurance-trucks-with-plows-bc/index.html"
     },
