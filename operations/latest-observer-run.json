@@ -1,13 +1,13 @@
 {
   "status": {
     "site": "plowinstallations.com",
-    "checkedAt": "2026-12-16T01:19:23.497891+00:00",
-    "trigger": "schedule",
-    "sourceCommit": "6e73e0cf0ffe1d8d94ae923019757a41b1b19bca",
+    "checkedAt": "2026-12-17T18:01:55.727915+00:00",
+    "trigger": "push",
+    "sourceCommit": "676351f1c1d74465dc197287bdf05584e57a801e",
     "scope": "Existing guide publication observer; not an article author or publisher",
     "status": "existing-guides-verified",
-    "checkedGuides": 24,
-    "passedGuides": 24,
+    "checkedGuides": 25,
+    "passedGuides": 25,
     "failures": [],
     "automaticArticleWriterConfigured": false,
     "automaticPublicationVerified": false,
@@ -43,6 +43,11 @@
     {
       "id": "how-to-pick-a-salt-spreader-for-a-pickup",
       "url": "https://www.plowinstallations.com/guides/how-to-pick-a-salt-spreader-for-a-pickup/",
+      "status": "done"
+    },
+    {
+      "id": "insurance-trucks-with-plows-bc",
+      "url": "https://www.plowinstallations.com/guides/insurance-trucks-with-plows-bc/",
       "status": "done"
     },
     {
@@ -137,5 +142,5 @@
     }
   ],
   "failures": [],
-  "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/49691621808"
+  "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50120882019"
 }

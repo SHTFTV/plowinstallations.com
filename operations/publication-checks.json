@@ -407,6 +407,23 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/49659465853",
       "loadedCommit": "b0a6249c46a48919b1057d31312bb03fe90ab656",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "insurance-trucks-with-plows-bc",
+        "title": "Insurance for Trucks With Plows in BC",
+        "url": "https://www.plowinstallations.com/guides/insurance-trucks-with-plows-bc/",
+        "publishedAt": "2026-12-16T17:52:30-08:00",
+        "image": "https://www.plowinstallations.com/brand/insurance-trucks-with-plows-bc.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-17T18:01:49.399512+00:00",
+        "verifiedAt": "2026-12-17T18:01:49.399523+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50120882019",
+      "loadedCommit": "676351f1c1d74465dc197287bdf05584e57a801e",
+      "siteSopVersion": 8
     }
   ]
 }
