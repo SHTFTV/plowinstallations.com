@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/insurance-trucks-with-plows-bc/",
+      "destination": "/guides/insurance-trucks-with-plows-bc/index.html"
+    },
+    {
+      "source": "/guides/insurance-trucks-with-plows-bc",
+      "destination": "/guides/insurance-trucks-with-plows-bc/index.html"
+    },
+    {
       "source": "/guides/western-pro-plow-3-stainless-vs-powder-coated",
       "destination": "/guides/western-pro-plow-3-stainless-vs-powder-coated/index.html"
     },
