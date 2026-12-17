@@ -2,7 +2,7 @@
   "id": "what-to-write-down-before-booking-a-snow-plow-upfit",
   "slug": "what-to-write-down-before-booking-a-snow-plow-upfit",
   "schemaVersion": 1,
-  "title": "What to write down before booking a snow-plow upfit",
+  "title": "Custom plow mounting and installation at Full Flow Hydraulics",
   "url": "https://www.plowinstallations.com/guides/what-to-write-down-before-booking-a-snow-plow-upfit/",
   "publishedAt": "2026-12-15T13:40:00-08:00",
   "displayDate": "December 15, 2026",
@@ -10,16 +10,16 @@
   "author": "PlowInstallations Editorial",
   "publisher": "PlowInstallations",
   "featuredImage": {
-    "path": "/brand/snow-plow-upfit-booking-notes.png",
-    "width": 1600,
-    "height": 900,
-    "sha256": "e524508b2bd79389c2fc1c25de70d6083264f58633825b81b00b20b3b9f52331",
-    "credit": "Original PlowInstallations.com editorial diagram",
-    "caption": "Original PlowInstallations.com editorial diagram of the notes to gather before booking a snow-plow upfit. Not a manufacturer photograph, and not a wiring or mounting drawing.",
-    "alt": "Editorial diagram of five notes to write down before booking a snow-plow upfit: truck year, the GVWR on the label, the existing hitch or bumper, the connector you can see, and the plow being asked about."
+    "path": "/brand/aldergrove-plow-side.webp",
+    "alt": "A green pickup on a shop lift with a snowplow blade in front of the bumper at Full Flow Hydraulics",
+    "caption": "The pickup and blade in the same frame",
+    "credit": "Full Flow Hydraulics",
+    "sha256": "142ddaa54c24d79b06f72c1d1ee6e52ec81bbc70efdbd5b707b5803d9bcce739",
+    "width": 1400,
+    "height": 1050
   },
-  "description": "Five notes to send before a snow-plow upfit quote: truck year, the GVWR on the certification label, the hitch or bumper already fitted, the connector you can see, and the plow you are asking about.",
-  "deck": "A shop can open a quote from clear notes and photos. This is the list to send. It is not a wiring, hydraulic, or frame procedure.",
+  "description": "See a pickup plow at Full Flow Hydraulics in Aldergrove, BC. Three shop photos show the blade, lights and mount, followed by a five-point upfit checklist.",
+  "deck": "What should you send a shop about a custom plow installation? Start with the truck, the blade and the hardware already fitted. These three views from Full Flow Hydraulics in Aldergrove show why a single front photo leaves questions unanswered.",
   "sourceReviewed": "2026-12-15",
   "editorialScope": "Questions for a shop before a snow-plow upfit is booked. No hydraulic, wiring, or frame-drilling procedure, and no model specifications beyond the label text reviewed on December 15, 2026.",
   "directAnswer": {
@@ -31,6 +31,66 @@
     ]
   },
   "sections": [
+    {
+      "id": "workshop-side",
+      "heading": "The pickup and blade in the same frame",
+      "paragraphs": [
+        {
+          "text": "The side view gives the other two photographs a scale and a direction. At the left edge is the back of the blade. At the right is the front wheel of the green pickup. Between them you can see the frame and lines that disappear behind the blade in a head-on view."
+        },
+        {
+          "text": "When a truck and a used plow arrive from different owners, start the enquiry by separating their histories. Say which pieces came with the pickup, which came with the blade and which parts are still at another location. If you have a receipt for an earlier installation, the part descriptions can be more useful to the shop than the colour of the blade."
+        }
+      ],
+      "photo": {
+        "path": "/brand/aldergrove-plow-side.webp",
+        "alt": "A green pickup on a shop lift with a snowplow blade in front of the bumper at Full Flow Hydraulics",
+        "caption": "The pickup and blade in the same frame",
+        "credit": "Full Flow Hydraulics",
+        "sha256": "142ddaa54c24d79b06f72c1d1ee6e52ec81bbc70efdbd5b707b5803d9bcce739"
+      }
+    },
+    {
+      "id": "workshop-lights",
+      "heading": "What is mounted above the bumper?",
+      "paragraphs": [
+        {
+          "text": "From the front, two rectangular lamps sit high above the bumper. The upright structure, hoses and wiring occupy the space in front of the grille. The side photograph gives only a partial view of that assembly."
+        },
+        {
+          "text": "For a shop conversation, describe what you know about the equipment as it stands today. Does the truck still have its plow lights? Is there a controller in the cab? If the previous owner removed the blade, mention anything left on the truck. Give each detail its own line so the installer can distinguish a missing item from one that simply fell outside the photo."
+        }
+      ],
+      "photo": {
+        "path": "/brand/aldergrove-plow-lights.webp",
+        "alt": "Pair of rectangular plow lamps above the front lift frame and hydraulic lines",
+        "caption": "What is mounted above the bumper?",
+        "credit": "Full Flow Hydraulics",
+        "sha256": "44c8c17814f1373ea75fffcae5844b1314f0c29db3c1cd6e38f0aa097ced4fd5"
+      }
+    },
+    {
+      "id": "workshop-mount",
+      "heading": "Where custom fabrication enters the discussion",
+      "paragraphs": [
+        {
+          "text": "This workshop detail shows the steel members below the bumper. It gives the installer a reference for the existing arrangement. A photograph alone cannot establish which pieces were fabricated, which belong to a specific mount kit or whether the assembly suits another vehicle."
+        },
+        {
+          "text": "Ask Durand at Full Flow Hydraulics to separate the proposed work into existing hardware to inspect, vehicle-specific components to source and any custom fabrication the shop recommends after inspection. For each custom item, ask what job it serves and how it changes the estimate. That makes the distinction between fabricating a part and fitting a supplied component clear on the work order."
+        },
+        {
+          "text": "The underside view was supplied by the shop. Leave under-truck photographs and inspection to the installer. The five notes below can be prepared from records and accessible views of the parked vehicle."
+        }
+      ],
+      "photo": {
+        "path": "/brand/aldergrove-plow-mount.webp",
+        "alt": "Close view of the lower mounting hardware and crossmember beneath the pickup bumper",
+        "caption": "Where custom fabrication enters the discussion",
+        "credit": "Full Flow Hydraulics",
+        "sha256": "eabcc84183ad863673e589cb495e6af9638df3a36045ea1cec7b0deb48675f2f"
+      }
+    },
     {
       "id": "why-the-shop-asks-for-five-notes",
       "heading": "Why the shop asks for five notes",
@@ -304,6 +364,39 @@
     "includeRecruitmentBanner": true,
     "installerAssociation": null,
     "publicationDateLocal": "2026-12-15",
-    "imageClaims": "Original PlowInstallations.com editorial diagram of the notes to gather before booking a snow-plow upfit. Not a manufacturer photograph, and not a wiring or mounting drawing."
+    "imageClaims": "Original PlowInstallations.com editorial diagram of the notes to gather before booking a snow-plow upfit. Not a manufacturer photograph, and not a wiring or mounting drawing. Three additional owner-supplied Full Flow workshop photos, cropped for privacy."
+  },
+  "modifiedAt": "2026-12-17T12:00:32-08:00",
+  "workshopPhotos": [
+    {
+      "path": "/brand/aldergrove-plow-side.webp",
+      "alt": "A green pickup on a shop lift with a snowplow blade in front of the bumper at Full Flow Hydraulics",
+      "caption": "The pickup and blade in the same frame",
+      "credit": "Full Flow Hydraulics",
+      "sha256": "142ddaa54c24d79b06f72c1d1ee6e52ec81bbc70efdbd5b707b5803d9bcce739"
+    },
+    {
+      "path": "/brand/aldergrove-plow-lights.webp",
+      "alt": "Pair of rectangular plow lamps above the front lift frame and hydraulic lines",
+      "caption": "What is mounted above the bumper?",
+      "credit": "Full Flow Hydraulics",
+      "sha256": "44c8c17814f1373ea75fffcae5844b1314f0c29db3c1cd6e38f0aa097ced4fd5"
+    },
+    {
+      "path": "/brand/aldergrove-plow-mount.webp",
+      "alt": "Close view of the lower mounting hardware and crossmember beneath the pickup bumper",
+      "caption": "Where custom fabrication enters the discussion",
+      "credit": "Full Flow Hydraulics",
+      "sha256": "eabcc84183ad863673e589cb495e6af9638df3a36045ea1cec7b0deb48675f2f"
+    }
+  ],
+  "checklistDiagram": {
+    "path": "/brand/snow-plow-upfit-booking-notes.png",
+    "width": 1600,
+    "height": 900,
+    "sha256": "e524508b2bd79389c2fc1c25de70d6083264f58633825b81b00b20b3b9f52331",
+    "credit": "Original PlowInstallations.com editorial diagram",
+    "caption": "Original PlowInstallations.com editorial diagram of the notes to gather before booking a snow-plow upfit. Not a manufacturer photograph, and not a wiring or mounting drawing.",
+    "alt": "Editorial diagram of five notes to write down before booking a snow-plow upfit: truck year, the GVWR on the label, the existing hitch or bumper, the connector you can see, and the plow being asked about."
   }
 }
