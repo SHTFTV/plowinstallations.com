@@ -1,15 +1,15 @@
 {
   "site": "plowinstallations.com",
-  "checkedAt": "2026-12-17T20:02:35.025656+00:00",
-  "trigger": "push",
-  "sourceCommit": "15b12854683aa72db2c0cf07fe831a3a7ca3857a",
+  "checkedAt": "2026-12-17T21:17:40.929078+00:00",
+  "trigger": "schedule",
+  "sourceCommit": "7332d06f2c73dcd29340f647376df73452ad62e2",
   "scope": "Existing guide publication observer; not an article author or publisher",
   "status": "attention-required",
-  "checkedGuides": 0,
-  "passedGuides": 0,
+  "checkedGuides": 25,
+  "passedGuides": 25,
   "failures": [
     {
-      "id": "discovery",
+      "id": "what-to-write-down-before-booking-a-snow-plow-upfit",
       "status": "metadata-invalid"
     }
   ],
