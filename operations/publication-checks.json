@@ -441,6 +441,23 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50124285252",
       "loadedCommit": "a250c74df17010c37ad1a6483842d31223d91765",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "plow-wiring-problems-and-quick-fixes",
+        "title": "Plow Wiring Problems and Quick Fixes",
+        "url": "https://www.plowinstallations.com/guides/plow-wiring-problems-and-quick-fixes/",
+        "publishedAt": "2026-12-18T06:00:00-08:00",
+        "image": "https://www.plowinstallations.com/brand/plow-wiring-problems-and-quick-fixes.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-18T16:21:26.266412+00:00",
+        "verifiedAt": "2026-12-18T16:21:26.266421+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50336936083",
+      "loadedCommit": "7da50d5fa4191666047341ff2de62376431dce47",
+      "siteSopVersion": 8
     }
   ]
 }
