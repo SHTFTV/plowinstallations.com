@@ -15,8 +15,9 @@ IMPORTED_IMAGE_DIGESTS = {
  IMPORTED_IMAGE_ORIGIN + 'will-snow-plow-void-truck-warranty.png': '577b2841f5f30bacdbb9902c23b27bd69eeb4b31e7d37b5d3c5c8b30f975833f',
 }
 class Schemas(HTMLParser):
- def __init__(self):super().__init__();self.on=False;self.raw=[];self.current=''
+ def __init__(self):super().__init__();self.on=False;self.raw=[];self.covers=[];self.current=''
  def handle_starttag(self,t,a):
+  if t=='meta' and dict(a).get('property')=='og:image':self.covers.append(dict(a).get('content'))
   if t=='script' and dict(a).get('type')=='application/ld+json':self.on=True;self.current=''
  def handle_data(self,d):
   if self.on:self.current+=d
@@ -37,6 +38,15 @@ def article_metadata(path):
  if re.fullmatch(r'\d{4}-\d{2}-\d{2}',a['datePublished']):stamp=stamp.replace(tzinfo=timezone.utc)
  if not stamp.tzinfo or stamp>datetime.now(timezone.utc)+timedelta(minutes=5):raise ValueError('Accurate nonfuture publication date required')
  image=a.get('image')
+ # A gallery must identify one unambiguous lead image in its social metadata.
+ if isinstance(image,list) and image and all(isinstance(x,dict) for x in image):
+  urls=[]
+  for photo in image:
+   if photo.get('@type')!='ImageObject':raise ValueError('Unsupported gallery image metadata')
+   validate_image_url(photo.get('url'))
+   urls.append(photo['url'])
+  if len(parser.covers)!=1 or urls.count(parser.covers[0])!=1:raise ValueError('Ambiguous gallery cover')
+  image=parser.covers[0]
  if isinstance(image,list) and len(image)==1 and isinstance(image[0],str):
   candidate=image[0]
   if candidate in IMPORTED_IMAGE_DIGESTS or candidate.startswith(ORIGIN+'/images/editorial/'):

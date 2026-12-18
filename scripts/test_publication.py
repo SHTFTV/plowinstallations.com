@@ -28,6 +28,13 @@ class Tests(unittest.TestCase):
    with self.subTest(image=image):self.assertEqual(self.metadata_with_image(image)['image'],url)
   for image in ['https://unreviewed.example/photo.webp',{'@type':'ImageObject','url':'https://unreviewed.example/photo.webp'}]:
    with self.subTest(image=image),self.assertRaisesRegex(ValueError,'host/path'):self.metadata_with_image(image)
+ def test_upfit_gallery_has_a_single_verified_cover(self):
+  path=v.ROOT/'public/guides/what-to-write-down-before-booking-a-snow-plow-upfit/index.html'
+  self.assertEqual(v.article_metadata(path)['image'],v.ORIGIN+'/brand/aldergrove-plow-side.webp')
+  with self.assertRaisesRegex(ValueError,'Ambiguous gallery cover'):
+   self.metadata_with_image([{'@type':'ImageObject','url':v.ORIGIN+'/brand/example.webp'}])
+  with self.assertRaisesRegex(ValueError,'host/path'):
+   self.metadata_with_image([{'@type':'ImageObject','url':'https://unreviewed.example/test.jpg'}])
  def test_ambiguous_or_missing_imageobject_urls_are_rejected(self):
   for image in [{'@type':'ImageObject'},{'@type':'ImageObject','url':{}},{'@type':'Other','url':'https://www.plowinstallations.com/brand/example.webp'},['https://www.plowinstallations.com/brand/example.webp']]:
    with self.subTest(image=image),self.assertRaises(ValueError):self.metadata_with_image(image)
