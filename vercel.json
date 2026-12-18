@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/plow-wiring-problems-and-quick-fixes/",
+      "destination": "/guides/plow-wiring-problems-and-quick-fixes/index.html"
+    },
+    {
+      "source": "/guides/plow-wiring-problems-and-quick-fixes",
+      "destination": "/guides/plow-wiring-problems-and-quick-fixes/index.html"
+    },
+    {
       "source": "/guides/plowing-with-half-ton-trucks-limits-to-know/",
       "destination": "/guides/plowing-with-half-ton-trucks-limits-to-know/index.html"
     },
