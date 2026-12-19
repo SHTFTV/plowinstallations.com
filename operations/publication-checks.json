@@ -458,6 +458,23 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50336936083",
       "loadedCommit": "7da50d5fa4191666047341ff2de62376431dce47",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "installing-a-plow-on-a-new-truck-model-fitment-basics",
+        "title": "Installing a Plow on a New Truck Model: Fitment Basics",
+        "url": "https://www.plowinstallations.com/guides/installing-a-plow-on-a-new-truck-model-fitment-basics/",
+        "publishedAt": "2026-12-19T06:00:00-08:00",
+        "image": "https://www.plowinstallations.com/brand/installing-a-plow-on-a-new-truck-model-fitment-basics.jpg"
+      },
+      "result": {
+        "status": "done",
+        "checkedAt": "2026-12-19T14:26:27.403914+00:00",
+        "verifiedAt": "2026-12-19T14:26:27.403928+00:00"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50498734695",
+      "loadedCommit": "82f95294b9e91f0197231a5116e3bca01ae3199e",
+      "siteSopVersion": 8
     }
   ]
 }
