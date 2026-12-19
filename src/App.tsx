@@ -92,7 +92,7 @@ export default function App() {
             onSubmitBid={() => {}}
           />
         )}
-      </main>
+      {activeTab === "directory" && (<aside style={{maxWidth:"68rem",margin:"24px auto",padding:"16px 24px",lineHeight:1.6,fontSize:"1rem"}}><strong>For contractors</strong> · Installers can use completed truck builds to show which vehicle and plow combinations they work with. Browse <a href="https://www.industryarmymarketing.com/contractor-marketing/?ref_site=plowinstallations.com" rel="nofollow" className="iam-contractor-guide" style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>Industry Army Marketing’s contractor marketing directory</a> by trade and city.</aside>)}</main>
 
       <InstallerPreviewCards/>
       <ShopGuideCards/>
