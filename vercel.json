@@ -4,6 +4,14 @@
   "framework": "vite",
   "rewrites": [
     {
+      "source": "/guides/installing-a-plow-on-a-new-truck-model-fitment-basics/",
+      "destination": "/guides/installing-a-plow-on-a-new-truck-model-fitment-basics/index.html"
+    },
+    {
+      "source": "/guides/installing-a-plow-on-a-new-truck-model-fitment-basics",
+      "destination": "/guides/installing-a-plow-on-a-new-truck-model-fitment-basics/index.html"
+    },
+    {
       "source": "/guides/plow-wiring-problems-and-quick-fixes/",
       "destination": "/guides/plow-wiring-problems-and-quick-fixes/index.html"
     },
