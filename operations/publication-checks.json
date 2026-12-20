@@ -475,6 +475,74 @@
       "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50498734695",
       "loadedCommit": "82f95294b9e91f0197231a5116e3bca01ae3199e",
       "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "how-long-does-plow-installation-take",
+        "title": "How Long Does a Plow Installation Take?",
+        "url": "https://www.plowinstallations.com/guides/how-long-does-plow-installation-take/",
+        "publishedAt": "2026-11-26T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/how-long-does-plow-installation-take.png"
+      },
+      "result": {
+        "status": "failed",
+        "checkedAt": "2026-12-20T01:04:44.180659+00:00",
+        "privateReason": "HTTP Error 402: Payment Required"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50562771502",
+      "loadedCommit": "924475c609fee19ae8fd91ad7746addc8a220282",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "how-to-pick-a-salt-spreader-for-a-pickup",
+        "title": "How to Pick a Salt Spreader for a Pickup",
+        "url": "https://www.plowinstallations.com/guides/how-to-pick-a-salt-spreader-for-a-pickup/",
+        "publishedAt": "2026-11-29T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/how-to-pick-a-salt-spreader-for-a-pickup.png"
+      },
+      "result": {
+        "status": "failed",
+        "checkedAt": "2026-12-20T01:05:29.839359+00:00",
+        "privateReason": "HTTP Error 402: Payment Required"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50562771502",
+      "loadedCommit": "924475c609fee19ae8fd91ad7746addc8a220282",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "plow-mount-types-between-brands",
+        "title": "Plow Mount Types: What Changes Between Brands",
+        "url": "https://www.plowinstallations.com/guides/plow-mount-types-between-brands/",
+        "publishedAt": "2026-11-27T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/plow-mount-types-between-brands.png"
+      },
+      "result": {
+        "status": "failed",
+        "checkedAt": "2026-12-20T01:06:16.132512+00:00",
+        "privateReason": "HTTP Error 402: Payment Required"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50562771502",
+      "loadedCommit": "924475c609fee19ae8fd91ad7746addc8a220282",
+      "siteSopVersion": 8
+    },
+    {
+      "article": {
+        "id": "will-snow-plow-void-truck-warranty",
+        "title": "Will a Snow Plow Void Your Truck Warranty?",
+        "url": "https://www.plowinstallations.com/guides/will-snow-plow-void-truck-warranty/",
+        "publishedAt": "2026-11-24T14:00:00+00:00",
+        "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/plowinstallations.com/will-snow-plow-void-truck-warranty.png"
+      },
+      "result": {
+        "status": "failed",
+        "checkedAt": "2026-12-20T01:07:05.114451+00:00",
+        "privateReason": "HTTP Error 402: Payment Required"
+      },
+      "runUrl": "https://github.com/SHTFTV/plowinstallations.com/actions/runs/50562771502",
+      "loadedCommit": "924475c609fee19ae8fd91ad7746addc8a220282",
+      "siteSopVersion": 8
     }
   ]
 }

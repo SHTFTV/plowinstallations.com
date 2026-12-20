@@ -131,36 +131,6 @@
       "verifiedAt": "2026-12-10T02:09:21.013620+00:00"
     },
     {
-      "title": "How Long Does a Plow Installation Take?",
-      "publishedAt": "2026-11-26T14:00:00+00:00",
-      "url": "https://www.plowinstallations.com/guides/how-long-does-plow-installation-take/",
-      "id": "fb78d2c9a69900daa1790119",
-      "site": "plowinstallations.com",
-      "status": "done",
-      "checkedAt": "2026-12-10T02:09:22.146019+00:00",
-      "verifiedAt": "2026-12-10T02:09:22.146040+00:00"
-    },
-    {
-      "title": "How to Pick a Salt Spreader for a Pickup",
-      "publishedAt": "2026-11-29T14:00:00+00:00",
-      "url": "https://www.plowinstallations.com/guides/how-to-pick-a-salt-spreader-for-a-pickup/",
-      "id": "b5096e4228d3155ce3a3bd07",
-      "site": "plowinstallations.com",
-      "status": "done",
-      "checkedAt": "2026-12-10T02:09:22.786540+00:00",
-      "verifiedAt": "2026-12-10T02:09:22.786559+00:00"
-    },
-    {
-      "title": "Plow Mount Types: What Changes Between Brands",
-      "publishedAt": "2026-11-27T14:00:00+00:00",
-      "url": "https://www.plowinstallations.com/guides/plow-mount-types-between-brands/",
-      "id": "37d48ddf117ab91d4b874408",
-      "site": "plowinstallations.com",
-      "status": "done",
-      "checkedAt": "2026-12-10T02:09:23.917114+00:00",
-      "verifiedAt": "2026-12-10T02:09:23.917148+00:00"
-    },
-    {
       "title": "Pre-Season Snow Plow Inspection Checklist",
       "publishedAt": "2026-12-01T14:00:00+00:00",
       "url": "https://www.plowinstallations.com/guides/pre-season-snow-plow-inspection-checklist/",
@@ -199,16 +169,6 @@
       "status": "done",
       "checkedAt": "2026-12-10T02:09:29.514335+00:00",
       "verifiedAt": "2026-12-10T02:09:29.514351+00:00"
-    },
-    {
-      "title": "Will a Snow Plow Void Your Truck Warranty?",
-      "publishedAt": "2026-11-24T14:00:00+00:00",
-      "url": "https://www.plowinstallations.com/guides/will-snow-plow-void-truck-warranty/",
-      "id": "31a674f38eff809f55382020",
-      "site": "plowinstallations.com",
-      "status": "done",
-      "checkedAt": "2026-12-10T02:09:30.792984+00:00",
-      "verifiedAt": "2026-12-10T02:09:30.793003+00:00"
     },
     {
       "title": "WESTERN WIDE-OUT vs WIDE-OUT XL: Truck Fit, Working Width and Installation Planning",
@@ -279,7 +239,43 @@
       "status": "done",
       "checkedAt": "2026-12-19T14:26:27.403914+00:00",
       "verifiedAt": "2026-12-19T14:26:27.403928+00:00"
+    },
+    {
+      "title": "How Long Does a Plow Installation Take?",
+      "publishedAt": "2026-11-26T14:00:00+00:00",
+      "url": "https://www.plowinstallations.com/guides/how-long-does-plow-installation-take/",
+      "id": "fb78d2c9a69900daa1790119",
+      "site": "plowinstallations.com",
+      "status": "failed",
+      "checkedAt": "2026-12-20T01:04:44.180659+00:00"
+    },
+    {
+      "title": "How to Pick a Salt Spreader for a Pickup",
+      "publishedAt": "2026-11-29T14:00:00+00:00",
+      "url": "https://www.plowinstallations.com/guides/how-to-pick-a-salt-spreader-for-a-pickup/",
+      "id": "b5096e4228d3155ce3a3bd07",
+      "site": "plowinstallations.com",
+      "status": "failed",
+      "checkedAt": "2026-12-20T01:05:29.839359+00:00"
+    },
+    {
+      "title": "Plow Mount Types: What Changes Between Brands",
+      "publishedAt": "2026-11-27T14:00:00+00:00",
+      "url": "https://www.plowinstallations.com/guides/plow-mount-types-between-brands/",
+      "id": "37d48ddf117ab91d4b874408",
+      "site": "plowinstallations.com",
+      "status": "failed",
+      "checkedAt": "2026-12-20T01:06:16.132512+00:00"
+    },
+    {
+      "title": "Will a Snow Plow Void Your Truck Warranty?",
+      "publishedAt": "2026-11-24T14:00:00+00:00",
+      "url": "https://www.plowinstallations.com/guides/will-snow-plow-void-truck-warranty/",
+      "id": "31a674f38eff809f55382020",
+      "site": "plowinstallations.com",
+      "status": "failed",
+      "checkedAt": "2026-12-20T01:07:05.114451+00:00"
     }
   ],
-  "updatedAt": "2026-12-19T14:26:27.404177+00:00"
+  "updatedAt": "2026-12-20T01:07:05.114925+00:00"
 }
