@@ -46,7 +46,8 @@ class Tests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,'differs'):v.validate_image(article['image'],original+b'changed')
  def test_imported_image_scope_rejects_an_unknown_asset_and_mismatched_bytes(self):
   article=v.article_metadata(P/'public/guides/how-long-does-plow-installation-take/index.html')
-  self.assertIn(article['image'],v.IMPORTED_IMAGE_DIGESTS)
+  self.assertEqual(article['image'],v.ORIGIN+'/images/editorial/how-long-does-plow-installation-take.jpg')
+  self.assertTrue((P/'public/images/editorial/how-long-does-plow-installation-take.jpg').is_file())
   with self.assertRaisesRegex(ValueError,'host/path'):v.validate_image_url(v.IMPORTED_IMAGE_ORIGIN+'unlisted.png')
   with self.assertRaisesRegex(ValueError,'differs'):v.validate_image(article['image'],b'\x89PNG\r\n\x1a\n'+b'x'*1100)
  def test_current_imageobject_article_verifies_exact_public_photo_and_rejects_changed_bytes(self):
